@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Project Request Form · Ahmad El Lahib</title>
+<meta name="description" content="Describe the app, website or software you need. Fill the project request form and send me the PDF for a detailed estimate per feature.">
+<link rel="canonical" href="https://ahmadellahib.dev/project-request/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Ahmad El Lahib">
+<meta property="og:title" content="Project Request Form · Ahmad El Lahib">
+<meta property="og:description" content="Describe the app, website or software you need and get a detailed estimate per feature.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmad El Lahib">
+<meta property="og:image" content="https://ahmadellahib.dev/assets/og-banner.jpg">
+<meta property="og:url" content="https://ahmadellahib.dev/project-request/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F5F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/pages.css?v=web2">
+<style>
+  .hero { padding-block: clamp(32px, 6vw, 64px) 28px; }
+  .how { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; margin-top: 8px; }
+  .how div { background: var(--sheet); border: 1px solid var(--rule); border-radius: 14px; padding: 14px 16px; font-size: 15px; color: var(--muted); }
+  .how b { display: block; color: var(--ink); font-family: var(--display); font-size: 17px; margin-bottom: 2px; }
+
+  form { display: grid; gap: 22px; padding-bottom: 40px; }
+  fieldset.sec { border: 1px solid var(--rule); border-radius: 18px; background: var(--sheet); padding: clamp(18px, 3.5vw, 30px); margin: 0; display: grid; gap: 22px; min-width: 0; }
+  fieldset.sec[hidden] { display: none; }
+  .sec legend { float: left; width: 100%; padding: 0; display: flex; gap: 12px; align-items: baseline; font-family: var(--display); font-size: clamp(22px, 2.6vw, 28px); font-weight: 700; line-height: 1.15; }
+  .sec legend + * { clear: both; }
+  .sec legend .n { font-family: var(--mono); font-size: 13px; color: var(--accent); font-weight: 600; letter-spacing: .06em; }
+  .sec .intro { color: var(--muted); font-size: 15px; margin-top: -10px; }
+
+  .q { display: grid; gap: 8px; min-width: 0; }
+  .q > label, .q > .ql { font-weight: 600; font-size: 16px; line-height: 1.4; }
+  .q .req { color: #C0392B; }
+  .q .help { color: var(--muted); font-size: 14px; margin-top: -4px; }
+  input[type=text], input[type=email], input[type=tel], input[type=date], textarea, select {
+    width: 100%; font: 400 16px var(--body); color: var(--ink); background: var(--paper);
+    border: 1.5px solid var(--rule); border-radius: 12px; padding: 12px 14px; min-width: 0;
+  }
+  textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .invalid input, .invalid textarea { border-color: #C0392B; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px 18px; }
+
+  .opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 8px; }
+  .opt { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1.5px solid var(--rule); border-radius: 12px; cursor: pointer; font-size: 15px; line-height: 1.4; background: var(--paper); }
+  .opt:hover { border-color: var(--accent); }
+  .opt input { margin: 3px 0 0; width: 17px; height: 17px; accent-color: var(--accent); flex: none; }
+  .opt:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+  .other { margin-top: 2px; }
+
+  .feat { display: grid; gap: 10px; }
+  .frow { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; border: 1.5px solid var(--rule); border-radius: 14px; padding: 12px; background: var(--paper); }
+  .frow .num { font-family: var(--mono); font-weight: 600; color: var(--accent); padding-top: 12px; text-align: center; }
+  .frow .fields { display: grid; gap: 8px; min-width: 0; }
+  .frow .top { display: grid; grid-template-columns: minmax(0, 1fr) 170px; gap: 8px; }
+  .frow textarea { min-height: 70px; }
+  .frow input, .frow textarea, .frow select { background: var(--sheet); }
+  .frow .rm { justify-self: end; background: none; border: 0; color: var(--muted); font: 600 13px var(--body); cursor: pointer; padding: 2px 4px; text-decoration: underline; }
+  @media (max-width: 560px) { .frow .top { grid-template-columns: minmax(0, 1fr); } }
+  .btn { cursor: pointer; }
+  .btn-small { padding: 9px 16px; font-size: 14px; justify-self: start; }
+  button.btn-ghost { background: none; }
+
+  .finish { display: grid; gap: 16px; }
+  .finish .row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .msg { font-size: 15px; color: var(--muted); }
+  .msg.err { color: #C0392B; }
+  .ok-box { border: 1.5px solid var(--ok); border-radius: 14px; padding: 16px 18px; display: grid; gap: 12px; }
+  .ok-box[hidden] { display: none; }
+  .ok-box b { color: var(--ok); }
+  .saved { font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
+  .privacy { font-size: 14px; color: var(--muted); }
+
+  /* ---- PDF document (rendered off-screen, always light) ---- */
+  #pdf-src { position: absolute; left: -10000px; top: 0; }
+  .doc { width: 710px; background: #fff; color: #1b2220; font: 13px/1.5 "IBM Plex Sans", "IBM Plex Sans Arabic", Arial, sans-serif; padding: 0 8px; }
+  .doc * { color-scheme: light; }
+  .doc .dh { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #2343D6; padding-bottom: 12px; }
+  .doc .dh h1 { font: 800 26px/1.1 "Bricolage Grotesque", Arial, sans-serif; color: #121A17; margin: 0; }
+  .doc .dh .sub { color: #5B6662; font-size: 12px; margin-top: 4px; }
+  .doc .dh .ref { text-align: right; font: 600 11px/1.5 "IBM Plex Mono", monospace; color: #5B6662; }
+  .doc .prod { margin-top: 16px; background: #E3E8FC; border-radius: 10px; padding: 12px 16px; }
+  .doc .prod .k { font: 600 10.5px "IBM Plex Mono", monospace; letter-spacing: .08em; text-transform: uppercase; color: #2343D6; }
+  .doc .prod .v { font: 800 22px/1.2 "Bricolage Grotesque", Arial, sans-serif; color: #121A17; }
+  .doc .prod .t { color: #3c4744; margin-top: 2px; }
+  .doc h2 { font: 700 15px "Bricolage Grotesque", Arial, sans-serif; color: #fff; background: #1F2F6B; border-radius: 6px; padding: 6px 10px; margin: 18px 0 8px; }
+  .doc .it { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 12px; padding: 6px 4px; border-bottom: 1px solid #E4E7E2; break-inside: avoid; }
+  .doc .it .l { font-weight: 600; color: #34403c; }
+  .doc .it .a { white-space: pre-wrap; word-break: break-word; }
+  .doc .it .a.empty { color: #A0A8A4; font-style: italic; }
+  .doc table { width: 100%; border-collapse: collapse; margin-top: 4px; }
+  .doc th { background: #E3E8FC; color: #1F2F6B; font-weight: 600; text-align: left; padding: 6px 8px; font-size: 12px; }
+  .doc td { border-bottom: 1px solid #E4E7E2; padding: 6px 8px; vertical-align: top; white-space: pre-wrap; word-break: break-word; }
+  .doc tr { break-inside: avoid; }
+  .doc .pri { font: 600 11px "IBM Plex Mono", monospace; white-space: nowrap; }
+  .doc .foot { margin-top: 22px; border: 1.5px solid #2343D6; border-radius: 10px; padding: 12px 16px; background: #F4F6FE; break-inside: avoid; }
+  .doc .foot b { color: #1F2F6B; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="mark" href="/"><span class="logo-glow"><img class="mark-logo" src="/assets/logo-mark-glow.png" width="140" height="48" alt=""></span>Ahmad El Lahib</a>
+    <div class="links"><a href="/android-app-developer-lebanon/">Android apps</a><a href="/website-developer-lebanon/">Websites</a><a href="/windows-app-developer-lebanon/">Windows apps</a><a href="/#work">Work</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a></div>
+  </nav>
+  <div class="crumbs"><a href="/">Home</a> / Project request</div>
+
+  <header class="hero">
+    <span class="eyebrow">Project request form</span>
+    <h1>Tell me about <em>your project</em></h1>
+    <p class="lede">Describe the app, website or software you need. The more detail you give, the more accurate my estimate. At the end you get a PDF of your answers to send me, and I reply with a requirements document (DRD), a plan and a price for each feature.</p>
+    <div class="how">
+      <div><b>1. Fill the form</b>Start with the product name and type. Only the questions that fit your project are shown.</div>
+      <div><b>2. Send me the PDF</b>One tap creates a PDF of your answers to send me on WhatsApp or by email.</div>
+      <div><b>3. Get your DRD</b>I send a detailed requirements document, plan and an estimate per feature.</div>
+    </div>
+    <p class="privacy">Your answers stay on your device and are saved as you type, so you can come back later. Nothing is sent anywhere until you send the PDF yourself. Not sure about a question? Skip it or write "not sure", and we'll decide it together.</p>
+  </header>
+
+  <form id="f" novalidate autocomplete="on"></form>
+
+  <footer>
+    <span>© 2026 <a href="/">Ahmad El Lahib</a> · Freelance developer in Baabda, Lebanon</span>
+    <span class="more"><a href="https://wa.me/96171312535">WhatsApp</a> · <a href="mailto:ahmad@ahmadellahib.dev">ahmad@ahmadellahib.dev</a></span>
+  </footer>
+</div>
+<div id="pdf-src" aria-hidden="true"></div>
+
+<script>
+(function () {
+  'use strict';
+  var WA = '96171312535', MAIL = 'ahmad@ahmadellahib.dev', KEY = 'project-request-v1';
+
+  // ---------- Form definition (also drives the PDF) ----------
+  // show: {types:[...]} -> visible if the project type matches; {feature:'x'} -> visible if that feature is ticked
+  var M = 'Mobile app', W = 'Website', A = 'Web app / dashboard', D = 'Windows desktop app', O = 'Other';
+  var SECTIONS = [
+    { id: 'start', title: 'Start here', intro: 'Name your product and choose what you need. The rest of the form adapts to your answers.', qs: [
+      { id: 'product', label: 'Product / project name', type: 'text', req: true, ph: 'e.g. FocusCard, Bella Restaurant website' },
+      { id: 'types', label: 'What do you need?', type: 'checks', req: true, options: [M, W, A, D, O], help: 'Tick all that apply.' },
+      { id: 'pitch', label: 'Describe your idea in a few sentences', type: 'textarea', req: true, ph: 'What is it, who is it for, and what problem does it solve?' },
+      { id: 'stage', label: 'Where are you today?', type: 'radio', options: ['Just an idea', 'I have designs / sketches', 'An existing app or site needs changes', 'Replacing an existing system'] }
+    ]},
+    { id: 'contact', title: 'Your contact details', qs: [
+      { id: 'name', label: 'Your name', type: 'text', req: true, ac: 'name' },
+      { id: 'company', label: 'Company / brand', type: 'text', ac: 'organization' },
+      { id: 'phone', label: 'WhatsApp / phone', type: 'tel', req: true, ac: 'tel', ph: '+961 ...' },
+      { id: 'email', label: 'Email', type: 'email', ac: 'email' },
+      { id: 'country', label: 'Country / city', type: 'text', ac: 'country-name' }
+    ], grid: true },
+    { id: 'business', title: 'Business and users', qs: [
+      { id: 'users', label: 'Who will use it?', type: 'checks', options: ['The general public', 'My customers', 'My staff / team', 'Students', 'Parents / children', 'Businesses (B2B)'], other: true },
+      { id: 'markets', label: 'In which countries?', type: 'checks', options: ['Lebanon', 'Middle East / Gulf', 'Europe', 'Worldwide'], other: true },
+      { id: 'volume', label: 'How many users do you expect in the first year?', type: 'radio', options: ['Under 100', '100 - 1,000', '1,000 - 10,000', 'More than 10,000', 'Not sure'] },
+      { id: 'refs', label: 'Similar apps or websites you like, and what you would do differently', type: 'textarea', ph: 'Names or links, and what you like or dislike about them' },
+      { id: 'model', label: 'How will the product make money?', type: 'checks', options: ['Free / internal use', 'Sell a physical product with it', 'Subscription', 'One-time purchase', 'Ads', 'Commission on orders', 'Not decided yet'], other: true }
+    ]},
+    { id: 'platforms', title: 'Platforms and devices', show: { types: [M, D] }, qs: [
+      { id: 'mobile', label: 'Which phones?', type: 'radio', show: { types: [M] }, options: ['Android only', 'iPhone only', 'Android and iPhone together', 'Android first, iPhone later', 'Not sure, please advise'] },
+      { id: 'tablets', label: 'Tablets too?', type: 'radio', show: { types: [M] }, options: ['Phones only', 'Phones and tablets', 'Tablets only'] },
+      { id: 'brands', label: 'Phone brands or devices your users mostly have', type: 'text', show: { types: [M] }, help: 'Some brands (Xiaomi, Huawei, Oppo...) handle background apps differently, which affects testing.' },
+      { id: 'windows', label: 'Windows app details', type: 'checks', show: { types: [D] }, options: ['Works offline', 'Installer (setup file)', 'Several PCs share the same data', 'Prints receipts / reports', 'Connects to a device (scanner, printer, scale...)', 'Runs on old or slow PCs'], other: true }
+    ]},
+    { id: 'web', title: 'Website details', show: { types: [W] }, qs: [
+      { id: 'webkind', label: 'What kind of website?', type: 'radio', options: ['Landing page (one page)', 'Company website', 'Catalogue / menu', 'Booking or ordering site', 'Blog / news'], other: true },
+      { id: 'pages', label: 'Which pages do you need?', type: 'textarea', ph: 'e.g. Home, About, Services, Gallery, Contact...' },
+      { id: 'content', label: 'Are the texts and photos ready?', type: 'radio', options: ['Yes, all ready', 'Partly', 'No, I need help with content'] },
+      { id: 'domain', label: 'Do you have a domain and hosting?', type: 'radio', options: ['Yes, both', 'Domain only', 'No, please set it up for me'] },
+      { id: 'webextras', label: 'Extras', type: 'checks', options: ['WhatsApp / call buttons', 'Contact form', 'Google Maps', 'Google ranking (SEO)', 'Google Business Profile', 'Edit texts and photos myself', 'Visitor statistics'], other: true }
+    ]},
+    { id: 'lang', title: 'Languages', qs: [
+      { id: 'langs', label: 'Which languages?', type: 'checks', options: ['English', 'Arabic (right-to-left)', 'French'], other: true },
+      { id: 'mainlang', label: 'Main language', type: 'text' }
+    ]},
+    { id: 'accounts', title: 'Accounts and users', show: { types: [M, A, D, O] }, qs: [
+      { id: 'login', label: 'Do users need an account?', type: 'radio', options: ['No account', 'Account required', 'Optional account', 'Not sure'] },
+      { id: 'signin', label: 'How should users sign in?', type: 'checks', options: ['Email and password', 'Phone number (SMS code)', 'Google', 'Apple', 'Username given by an admin'], other: true },
+      { id: 'roles', label: 'Different types of users and what each can do', type: 'textarea', ph: 'e.g. Customer: orders and tracks. Driver: sees deliveries. Admin: manages everything.' },
+      { id: 'offline', label: 'Should it work without internet?', type: 'radio', options: ['Yes, fully', 'Partly', 'No', 'Not sure'] }
+    ]},
+    { id: 'features', title: 'Features', intro: 'This is the most important part. Each feature gets its own estimate, so you can choose what to build first.', qs: [
+      { id: 'common', label: 'Tick the features you need', type: 'checks', options: ['Push notifications', 'Chat / messaging', 'Maps and location', 'Camera / photos / files upload', 'QR / barcode scanning', 'NFC (cards, tags)', 'Block or limit other apps', 'Bluetooth / connected devices', 'Bookings / appointments', 'Orders / cart', 'Search and filters', 'Reviews and ratings', 'Stats / reports / charts', 'Reminders / alarms', 'Social sharing', 'AI features (chat, image, voice)'], other: true },
+      { id: 'flist', label: 'List your main features and how each should work', type: 'features', help: 'One feature per row. Mark each as Must have, Nice to have, or Later. Anything not listed here is not included in the estimate.' }
+    ]},
+    { id: 'nfc', title: 'NFC cards and tags', show: { feature: 'NFC (cards, tags)' }, qs: [
+      { id: 'nfcuse', label: 'What happens when the user taps the NFC card or tag?', type: 'textarea' },
+      { id: 'nfcsupplier', label: 'Do you have a card supplier?', type: 'radio', options: ['Yes', 'No, please advise'] },
+      { id: 'chip', label: 'Chip type', type: 'radio', help: 'Recommended: NTAG215 (Android and iPhone). Anti-copy: NTAG424 DNA. Avoid MIFARE Classic and 125 kHz cards.', options: ['NTAG213 / 215 / 216', 'NTAG424 DNA (anti-copy)', 'Not sure, please advise'], other: true },
+      { id: 'nfcform', label: 'Form of the NFC product', type: 'checks', options: ['Card', 'Sticker / tag', 'Keychain', 'Built into a product'], other: true },
+      { id: 'nfcsec', label: 'Card security', type: 'checks', options: ['Only my brand’s cards work', 'Each card linked to one user', 'Protection against copying', 'Card activation code / QR'] },
+      { id: 'nfclost', label: 'What should happen if a card is lost?', type: 'textarea' }
+    ]},
+    { id: 'block', title: 'Blocking other apps', show: { feature: 'Block or limit other apps' }, qs: [
+      { id: 'blockwhat', label: 'Which apps can be blocked?', type: 'radio', options: ['A fixed list (e.g. Instagram, TikTok, YouTube)', 'The user chooses any app', 'Both'] },
+      { id: 'blocksites', label: 'Block websites in the browser too?', type: 'radio', options: ['Yes', 'No', 'Later'] },
+      { id: 'neverblock', label: 'Apps that must never be blocked', type: 'checks', options: ['Phone calls', 'WhatsApp / messages', 'Maps', 'Banking apps'], other: true },
+      { id: 'blockhow', label: 'How does blocking start and end?', type: 'checks', options: ['Tap to block, tap again to unblock', 'Timer / duration', 'Schedules (e.g. 10 pm - 7 am)', 'Modes (study, work, sleep)'], other: true },
+      { id: 'blockscreen', label: 'What the user sees when opening a blocked app', type: 'textarea', ph: 'e.g. branded screen with a motivational message and time left' },
+      { id: 'strict', label: 'Strict mode (harder to bypass by changing settings or uninstalling)', type: 'radio', options: ['As strict as possible', 'Medium', 'Keep it simple'] },
+      { id: 'emergency', label: 'Emergency unlock', type: 'checks', options: ['Limited unlocks per month', 'Wait time before unlocking', 'PIN / password', 'Contact support'], other: true }
+    ]},
+    { id: 'admin', title: 'Admin panel and data', qs: [
+      { id: 'needadmin', label: 'Do you need an admin panel to manage things yourself?', type: 'radio', options: ['Yes', 'No', 'Later', 'Not sure'] },
+      { id: 'admintasks', label: 'What should you manage in it?', type: 'checks', options: ['Users', 'Content / texts / photos', 'Products / services / prices', 'Orders / bookings', 'Send notifications', 'Reports and statistics', 'Cards / devices'], other: true },
+      { id: 'integr', label: 'Systems it must connect to', type: 'textarea', ph: 'e.g. existing website, Excel sheets, accounting software, delivery company, an API' },
+      { id: 'import', label: 'Existing data to import', type: 'text', ph: 'e.g. 500 products in Excel' }
+    ]},
+    { id: 'payments', title: 'Payments', qs: [
+      { id: 'pay', label: 'Will users pay inside the product?', type: 'checks', options: ['No payments', 'Cash on delivery', 'Orders by WhatsApp', 'Google Play / App Store purchases', 'Subscriptions'], other: true, help: 'Note: Google and Apple take a commission on digital purchases inside apps.' }
+    ]},
+    { id: 'design', title: 'Design and branding', qs: [
+      { id: 'brand', label: 'Logo, colors and fonts', type: 'radio', options: ['Ready, I will send them', 'Partly ready', 'I need help with this'] },
+      { id: 'designs', label: 'Existing designs (Figma, sketches, screenshots)', type: 'radio', options: ['Yes', 'No', 'A simple clean design is fine'] },
+      { id: 'look', label: 'Style you like (links or names of apps / sites)', type: 'textarea' },
+      { id: 'dark', label: 'Dark mode', type: 'radio', options: ['Yes', 'No', 'Not important'] }
+    ]},
+    { id: 'legal', title: 'Privacy and legal', qs: [
+      { id: 'sensitive', label: 'Will it store personal or sensitive data?', type: 'checks', options: ['Names / phone numbers', 'Location', 'Photos / files', 'Health data', 'Children’s data (under 13)', 'None'], other: true },
+      { id: 'policy', label: 'Privacy policy and terms of use', type: 'radio', options: ['I have them', 'Please help me prepare them', 'Not needed / not sure'] }
+    ]},
+    { id: 'publish', title: 'Publishing and ownership', qs: [
+      { id: 'stores', label: 'Store / hosting accounts in your name', type: 'radio', show: { types: [M] }, help: 'Google Play: $25 once. Apple: $99 per year. The app stays yours.', options: ['I have them', 'Please guide me to open them', 'Not sure'] },
+      { id: 'owner', label: 'Accounts under', type: 'radio', options: ['A company', 'My personal name', 'Not sure'] },
+      { id: 'support', label: 'Support after launch', type: 'checks', options: ['Bug fixes', 'Monthly maintenance', 'New features later', 'Train my team', 'Not needed'] }
+    ]},
+    { id: 'plan', title: 'Timeline and budget', qs: [
+      { id: 'deadline', label: 'Is there a date it must be ready by?', type: 'text', ph: 'e.g. before Ramadan, for an event on 15 March' },
+      { id: 'budget', label: 'Budget range for the first version', type: 'radio', options: ['Under $500', '$500 - $1,500', '$1,500 - $3,500', '$3,500 - $7,000', 'More than $7,000', 'Not sure, I need an estimate'] },
+      { id: 'stages', label: 'Build in stages?', type: 'radio', options: ['Yes, start with the most important features', 'No, everything at once', 'Not sure'] },
+      { id: 'more', label: 'Anything else I should know?', type: 'textarea', ph: 'Ideas, concerns, questions, links...' }
+    ]}
+  ];
+
+  // ---------- State ----------
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+  if (!Array.isArray(state.flist) || !state.flist.length) state.flist = [{}, {}, {}];
+  var saveTimer;
+  function save() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () {
+      try { localStorage.setItem(KEY, JSON.stringify(state)); var s = $('#saved'); if (s) s.textContent = 'Saved on this device · ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); } catch (e) {}
+    }, 300);
+  }
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function arr(v) { return Array.isArray(v) ? v : []; }
+  function visible(show) {
+    if (!show) return true;
+    if (show.types) return arr(state.types).some(function (t) { return show.types.indexOf(t) >= 0; });
+    if (show.feature) return arr(state.common).indexOf(show.feature) >= 0;
+    return true;
+  }
+
+  // ---------- Render form ----------
+  var form = $('#f');
+  function renderQ(q) {
+    var id = 'q-' + q.id, v = state[q.id], h = '';
+    var lab = esc(q.label) + (q.req ? ' <span class="req" aria-hidden="true">*</span>' : '');
+    var help = q.help ? '<p class="help" id="' + id + '-h">' + esc(q.help) + '</p>' : '';
+    if (q.type === 'text' || q.type === 'tel' || q.type === 'email') {
+      h = '<label for="' + id + '">' + lab + '</label>' + help + '<input id="' + id + '" type="' + q.type + '" data-k="' + q.id + '"' + (q.req ? ' required' : '') + (q.ac ? ' autocomplete="' + q.ac + '"' : '') + (q.ph ? ' placeholder="' + esc(q.ph) + '"' : '') + ' value="' + esc(v) + '">';
+    } else if (q.type === 'textarea') {
+      h = '<label for="' + id + '">' + lab + '</label>' + help + '<textarea id="' + id + '" data-k="' + q.id + '" dir="auto"' + (q.req ? ' required' : '') + (q.ph ? ' placeholder="' + esc(q.ph) + '"' : '') + '>' + esc(v) + '</textarea>';
+    } else if (q.type === 'radio' || q.type === 'checks') {
+      var multi = q.type === 'checks';
+      h = '<span class="ql" id="' + id + '-l">' + lab + '</span>' + help + '<div class="opts" role="' + (multi ? 'group' : 'radiogroup') + '" aria-labelledby="' + id + '-l">' +
+        q.options.map(function (o) {
+          var on = multi ? arr(v).indexOf(o) >= 0 : v === o;
+          return '<label class="opt"><input type="' + (multi ? 'checkbox' : 'radio') + '" name="' + q.id + '" value="' + esc(o) + '" data-k="' + q.id + '"' + (on ? ' checked' : '') + '><span>' + esc(o) + '</span></label>';
+        }).join('') + '</div>' +
+        (q.other ? '<input class="other" type="text" data-k="' + q.id + '_other" placeholder="Other (write here)" aria-label="' + esc(q.label) + ': other" value="' + esc(state[q.id + '_other']) + '">' : '');
+    } else if (q.type === 'features') {
+      h = '<span class="ql">' + lab + '</span>' + help + '<div class="feat" id="flist"></div><button type="button" class="btn btn-ghost btn-small" id="addf">+ Add a feature</button>';
+    }
+    return '<div class="q" data-q="' + q.id + '"' + (q.show ? ' data-show=\'' + JSON.stringify(q.show) + '\'' : '') + '>' + h + '</div>';
+  }
+
+  function renderForm() {
+    var html = SECTIONS.map(function (s, i) {
+      var body = s.qs.map(renderQ).join('');
+      return '<fieldset class="sec" id="s-' + s.id + '"' + (s.show ? ' data-show=\'' + JSON.stringify(s.show) + '\'' : '') + '><legend><span class="n">' + String(i + 1).padStart(2, '0') + '</span>' + esc(s.title) + '</legend>' +
+        (s.intro ? '<p class="intro">' + esc(s.intro) + '</p>' : '') + (s.grid ? '<div class="grid2">' + body + '</div>' : body) + '</fieldset>';
+    }).join('');
+    html += '<fieldset class="sec finish" id="s-finish"><legend><span class="n">✓</span>Create and send your PDF</legend>' +
+      '<p class="intro">Check your answers, then create the PDF. On a phone you can send it to me straight away on WhatsApp or by email.</p>' +
+      '<div class="row"><button type="button" class="btn btn-primary" id="mk">Create my PDF</button><button type="button" class="btn btn-ghost" id="clr">Clear the form</button></div>' +
+      '<p class="msg" id="msg" role="status" aria-live="polite"></p>' +
+      '<div class="ok-box" id="done" hidden><p><b>Your PDF is ready.</b> Send it to me so I can prepare your DRD and estimate.</p>' +
+      '<div class="row"><button type="button" class="btn btn-primary" id="share" hidden>Send the PDF</button><a class="btn btn-ghost" id="dl" download>Download the PDF</a></div>' +
+      '<p class="msg">Then message me so I know it’s coming: <a id="wa" target="_blank" rel="noopener">WhatsApp +961 71 312 535</a> or <a id="em">' + MAIL + '</a>. Attach the downloaded PDF to your message.</p></div>' +
+      '<p class="saved" id="saved"></p></fieldset>';
+    form.innerHTML = html;
+    renderFeatures();
+    applyVisibility();
+  }
+
+  function renderFeatures() {
+    var box = $('#flist');
+    box.innerHTML = state.flist.map(function (f, i) {
+      return '<div class="frow" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><div class="fields">' +
+        '<div class="top"><input type="text" data-f="name" placeholder="Feature name, e.g. Book an appointment" aria-label="Feature ' + (i + 1) + ' name" value="' + esc(f.name) + '">' +
+        '<select data-f="pri" aria-label="Feature ' + (i + 1) + ' priority">' + ['Must have', 'Nice to have', 'Later'].map(function (p) { return '<option' + ((f.pri || 'Must have') === p ? ' selected' : '') + '>' + p + '</option>'; }).join('') + '</select></div>' +
+        '<textarea data-f="desc" dir="auto" placeholder="How should it work? Who uses it, what do they see, what happens next?" aria-label="Feature ' + (i + 1) + ' details">' + esc(f.desc) + '</textarea>' +
+        (state.flist.length > 1 ? '<button type="button" class="rm" data-rm="' + i + '">Remove</button>' : '') + '</div></div>';
+    }).join('');
+  }
+
+  function applyVisibility() {
+    form.querySelectorAll('[data-show]').forEach(function (el) { el.hidden = !visible(JSON.parse(el.getAttribute('data-show'))); });
+  }
+
+  // ---------- Events ----------
+  form.addEventListener('input', function (e) {
+    var t = e.target, k = t.getAttribute('data-k'), fk = t.getAttribute('data-f');
+    if (fk) { var i = +t.closest('.frow').getAttribute('data-i'); state.flist[i][fk] = t.value; save(); return; }
+    if (!k) return;
+    if (t.type === 'checkbox') {
+      state[k] = Array.prototype.map.call(form.querySelectorAll('input[type=checkbox][name="' + k + '"]:checked'), function (x) { return x.value; });
+    } else if (t.type === 'radio') {
+      state[k] = t.value;
+    } else {
+      state[k] = t.value;
+    }
+    t.closest('.q') && t.closest('.q').classList.remove('invalid');
+    if (k === 'types' || k === 'common') applyVisibility();
+    save();
+  });
+  form.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t.tagName === 'SELECT' && t.getAttribute('data-f')) { state.flist[+t.closest('.frow').getAttribute('data-i')].pri = t.value; save(); }
+  });
+  form.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.id === 'addf') { state.flist.push({}); renderFeatures(); save(); var rows = form.querySelectorAll('.frow'); rows[rows.length - 1].querySelector('input').focus(); }
+    else if (t.hasAttribute('data-rm')) { state.flist.splice(+t.getAttribute('data-rm'), 1); renderFeatures(); save(); }
+    else if (t.id === 'clr') {
+      if (confirm('Clear all your answers? This cannot be undone.')) { state = { flist: [{}, {}, {}] }; try { localStorage.removeItem(KEY); } catch (er) {} renderForm(); window.scrollTo({ top: 0 }); }
+    }
+    else if (t.id === 'mk') makePdf();
+    else if (t.id === 'share') sharePdf();
+  });
+
+  // ---------- Validation ----------
+  function validate() {
+    var bad = [];
+    SECTIONS.forEach(function (s) { s.qs.forEach(function (q) {
+      if (!q.req) return;
+      var v = state[q.id], empty = Array.isArray(v) ? !v.length : !String(v || '').trim();
+      var el = form.querySelector('[data-q="' + q.id + '"]');
+      if (empty) { bad.push(q.label); el.classList.add('invalid'); }
+    }); });
+    if (bad.length) {
+      var first = form.querySelector('.invalid'); first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var inp = first.querySelector('input,textarea'); inp && inp.focus({ preventScroll: true });
+    }
+    return bad;
+  }
+
+  // ---------- PDF ----------
+  var pdfBlob = null, pdfName = '';
+  function answerOf(q) {
+    var v = state[q.id], other = state[q.id + '_other'];
+    var out = Array.isArray(v) ? v.slice() : (v ? [v] : []);
+    if (other && other.trim()) out.push('Other: ' + other.trim());
+    return Array.isArray(v) ? out.join(', ') : out.join(' · ');
+  }
+  // One block per line, each with its own direction, so Arabic and English lines render correctly in the PDF
+  function para(text) {
+    return String(text).split(/\n/).map(function (line) {
+      var rtl = /^[^A-Za-z]*[؀-ۿ]/.test(line);
+      return '<div dir="' + (rtl ? 'rtl' : 'ltr') + '" style="text-align:' + (rtl ? 'right' : 'left') + '">' + (esc(line) || '&nbsp;') + '</div>';
+    }).join('');
+  }
+  function refNo() {
+    if (!state.ref) { var d = new Date(); state.ref = 'PR-' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '-' + Math.random().toString(36).slice(2, 6).toUpperCase(); save(); }
+    return state.ref;
+  }
+  function buildDoc() {
+    var date = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    var h = '<div class="doc"><div class="dh"><div><h1>Project Request</h1><div class="sub">Prepared for Ahmad El Lahib · ahmadellahib.dev · ' + MAIL + '</div></div>' +
+      '<div class="ref">' + esc(refNo()) + '<br>' + esc(date) + '</div></div>' +
+      '<div class="prod"><div class="k">Product</div><div class="v">' + esc(state.product) + '</div><div class="t">' + esc(arr(state.types).join(' · ')) + '</div></div>';
+    SECTIONS.forEach(function (s) {
+      if (!visible(s.show)) return;
+      var items = s.qs.filter(function (q) { return visible(q.show) && !(s.id === 'start' && (q.id === 'product' || q.id === 'types')); });
+      if (!items.length) return;
+      h += '<h2>' + esc(s.title) + '</h2>';
+      items.forEach(function (q) {
+        if (q.type === 'features') {
+          var rows = state.flist.filter(function (f) { return (f.name || '').trim() || (f.desc || '').trim(); });
+          h += '<table><thead><tr><th style="width:30px">#</th><th style="width:190px">Feature</th><th>How it should work</th><th style="width:92px">Priority</th></tr></thead><tbody>' +
+            (rows.length ? rows.map(function (f, i) { return '<tr><td>' + (i + 1) + '</td><td><b>' + para(f.name || '(no name)') + '</b></td><td>' + para(f.desc || '') + '</td><td class="pri">' + esc(f.pri || 'Must have') + '</td></tr>'; }).join('')
+              : '<tr><td colspan="4" style="color:#A0A8A4;font-style:italic">No features listed</td></tr>') + '</tbody></table>';
+        } else {
+          var a = answerOf(q);
+          h += '<div class="it"><div class="l">' + esc(q.label) + '</div><div class="a' + (a ? '' : ' empty') + '">' + (a ? para(a) : 'Not answered') + '</div></div>';
+        }
+      });
+    });
+    h += '<div class="foot"><b>Next steps.</b> Ahmad reviews this request and prepares a requirements document (DRD) with the full feature list, a plan and an estimate for each feature, for you to approve before work starts. Anything not in the approved DRD is not included and can be added later as a Request for Change (RFC).</div></div>';
+    return h;
+  }
+  function loadLib() {
+    if (window.html2pdf) return Promise.resolve();
+    return new Promise(function (res, rej) {
+      var s = document.createElement('script');
+      s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js';
+      s.onload = res; s.onerror = function () { rej(new Error('lib')); };
+      document.head.appendChild(s);
+    });
+  }
+  // The PDF renderer cannot shape Arabic, so each right-to-left line is drawn by the browser on a canvas
+  // (which shapes Arabic and mixed text correctly), wrapped to the cell width, and placed as an image.
+  function rtlToImages(root) {
+    var lines = root.querySelectorAll('[dir="rtl"]');
+    if (!lines.length) return Promise.resolve();
+    var font = '400 13px "IBM Plex Sans Arabic", "IBM Plex Sans", Arial, sans-serif';
+    var ready = document.fonts && document.fonts.load ? document.fonts.load(font, 'ب') : Promise.resolve();
+    return ready.then(function () {
+      var S = 3, LH = 20;
+      lines.forEach(function (el) {
+        var w = el.clientWidth || 400, text = el.textContent;
+        var bold = getComputedStyle(el).fontWeight >= 600;
+        var f = bold ? font.replace('400', '600') : font;
+        var c = document.createElement('canvas'), x = c.getContext('2d');
+        x.font = f;
+        var words = text.split(/\s+/), out = [], cur = '';
+        words.forEach(function (wd) {
+          var t = cur ? cur + ' ' + wd : wd;
+          if (cur && x.measureText(t).width > w) { out.push(cur); cur = wd; } else cur = t;
+        });
+        if (cur) out.push(cur);
+        c.width = w * S; c.height = out.length * LH * S;
+        x = c.getContext('2d'); x.scale(S, S); x.font = f; x.fillStyle = '#1b2220';
+        x.direction = 'rtl'; x.textAlign = 'right'; x.textBaseline = 'middle';
+        out.forEach(function (ln, i) { x.fillText(ln, w, i * LH + LH / 2); });
+        var img = document.createElement('img');
+        img.src = c.toDataURL('image/png'); img.width = w; img.height = out.length * LH; img.alt = text;
+        img.style.display = 'block';
+        el.textContent = ''; el.appendChild(img);
+      });
+    });
+  }
+  function setMsg(t, err) { var m = $('#msg'); m.textContent = t; m.classList.toggle('err', !!err); }
+  function makePdf() {
+    var bad = validate();
+    if (bad.length) { setMsg('Please fill in: ' + bad.join(', ') + '.', true); return; }
+    var btn = $('#mk'); btn.disabled = true; setMsg('Creating your PDF…');
+    $('#done').hidden = true;
+    var src = $('#pdf-src'); src.innerHTML = buildDoc();
+    var safe = String(state.product || 'project').replace(/[^\w؀-ۿ -]+/g, '').trim().replace(/\s+/g, '-').slice(0, 40) || 'project';
+    pdfName = 'Project-Request-' + safe + '.pdf';
+    loadLib().then(function () {
+      return (document.fonts && document.fonts.ready) || null;
+    }).then(function () {
+      return rtlToImages(src);
+    }).then(function () {
+      return window.html2pdf().set({
+        margin: [12, 10, 14, 10], filename: pdfName,
+        image: { type: 'jpeg', quality: 0.92 },
+        html2canvas: { scale: 2, useCORS: true, backgroundColor: '#ffffff', scrollX: 0, scrollY: 0 },
+        jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+        pagebreak: { mode: ['css', 'legacy'], avoid: ['.it', 'tr', 'h2', '.foot', '.prod'] }
+      }).from(src.innerHTML, 'string').toPdf().get('pdf').then(function (pdf) {
+        var n = pdf.internal.getNumberOfPages();
+        for (var i = 1; i <= n; i++) {
+          pdf.setPage(i); pdf.setFontSize(8); pdf.setTextColor(140);
+          pdf.text(state.product ? 'Project Request · ' + refNo() : 'Project Request', 10, 290);
+          pdf.text('Page ' + i + ' of ' + n, 200, 290, { align: 'right' });
+        }
+        return pdf.output('blob');
+      });
+    }).then(function (blob) {
+      pdfBlob = blob; src.innerHTML = '';
+      var dl = $('#dl'); if (dl.href) URL.revokeObjectURL(dl.href); dl.href = URL.createObjectURL(blob); dl.download = pdfName;
+      var text = 'Hi Ahmad, I filled the project request for "' + (state.product || '') + '" (' + refNo() + '). I’m sending you the PDF.';
+      $('#wa').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+      $('#em').href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Project request: ' + (state.product || '') + ' (' + refNo() + ')') + '&body=' + encodeURIComponent(text + '\n\n(Please attach the PDF.)');
+      var file = new File([blob], pdfName, { type: 'application/pdf' });
+      $('#share').hidden = !(navigator.canShare && navigator.canShare({ files: [file] }));
+      $('#done').hidden = false; setMsg('');
+      $('#done').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }).catch(function () {
+      src.innerHTML = '';
+      setMsg('Sorry, the PDF could not be created. Check your internet connection and try again, or send me your answers on WhatsApp.', true);
+    }).then(function () { btn.disabled = false; });
+  }
+  function sharePdf() {
+    if (!pdfBlob) return;
+    var file = new File([pdfBlob], pdfName, { type: 'application/pdf' });
+    navigator.share({ files: [file], title: 'Project request: ' + (state.product || ''), text: 'Project request for "' + (state.product || '') + '" (' + refNo() + ')' })
+      .catch(function (e) { if (e && e.name !== 'AbortError') setMsg('Sharing did not work. Please download the PDF and attach it to a message.', true); });
+  }
+
+  renderForm();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b0c5ae7c3c414172b4d238d3b7402cc6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
