@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Web development in Beirut: fast websites for phones</title>
+<meta name="description" content="Web development in Beirut for real conditions: phones, prepaid data, weak 4G and power cuts. What makes a site slow, and 8 checks you can run yourself.">
+<link rel="canonical" href="https://ahmadellahib.dev/blog/web-development-beirut-fast-websites/">
+<link rel="alternate" hreflang="en" href="https://ahmadellahib.dev/blog/web-development-beirut-fast-websites/">
+<link rel="alternate" hreflang="ar" href="https://ahmadellahib.dev/ar/blog/web-development-beirut-fast-websites/">
+<link rel="alternate" hreflang="x-default" href="https://ahmadellahib.dev/blog/web-development-beirut-fast-websites/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Ahmad El Lahib">
+<meta property="og:title" content="Web development in Beirut: fast websites for phones · Ahmad El Lahib">
+<meta property="og:description" content="Web development in Beirut for real conditions: phones, prepaid data, weak 4G and power cuts. What makes a site slow, and 8 checks you can run yourself.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmad El Lahib">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://ahmadellahib.dev/assets/og-banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ahmadellahib.dev/blog/web-development-beirut-fast-websites/">
+<meta property="article:published_time" content="2026-12-02">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F5F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/pages.css?v=work1">
+<style>
+.article { max-width: 70ch; }
+.article h2 { font-size: clamp(24px, 3vw, 30px); margin: 36px 0 12px; }
+.article p, .article li { color: var(--ink); }
+.article p + p { margin-top: 12px; }
+.article ul, .article ol { padding-inline-start: 22px; display: grid; gap: 8px; margin: 12px 0; }
+.meta { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+html[lang="ar"] .meta { font-family: var(--body); }
+.answer { background: var(--accent-soft); border-radius: 14px; padding: 18px 20px; }
+.answer p { color: var(--ink); }
+.table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--rule); border-radius: 14px; background: var(--sheet); }
+.article table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.article th, .article td { text-align: start; padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.article tr:last-child td, .article tr:last-child th { border-bottom: 0; }
+.article thead th { font-size: 13px; color: var(--muted); font-weight: 600; }
+.article tbody th { font-weight: 600; }
+.article td small, .article th small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; margin-top: 2px; }
+.article .num { white-space: nowrap; font-weight: 600; }
+@media (max-width: 420px) { .article th, .article td { padding: 9px 8px; font-size: 14px; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ahmadellahib.dev/blog/web-development-beirut-fast-websites/#post",
+      "headline": "Web development in Beirut: fast websites for phones",
+      "description": "Web development in Beirut for real conditions: phones, prepaid data, weak 4G and power cuts. What makes a site slow, and 8 checks you can run yourself.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "url": "https://ahmadellahib.dev/blog/web-development-beirut-fast-websites/",
+      "mainEntityOfPage": "https://ahmadellahib.dev/blog/web-development-beirut-fast-websites/",
+      "image": "https://ahmadellahib.dev/assets/ahmad-el-lahib-square.jpg",
+      "author": {
+        "@id": "https://ahmadellahib.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://ahmadellahib.dev/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ahmadellahib.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ahmadellahib.dev/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Web development in Beirut: fast websites for phones",
+          "item": "https://ahmadellahib.dev/blog/web-development-beirut-fast-websites/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my website slow on phones in Lebanon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually heavy photos, page-builder scripts, sliders and embeds that were never tested on mobile data. On a laptop on office Wi-Fi they don't show; on a phone on 4G they do. Test on mobile data and run PageSpeed Insights on the Mobile tab to see what is heavy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does website speed affect Google ranking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, as one signal among many. Google indexes the mobile version of your site and uses Core Web Vitals as part of page experience. Content, relevance and reviews matter more, but a slow site also loses visitors before they contact you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast should a website load in Lebanon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aim for the main content to appear within about 2.5 seconds on a phone on mobile data, which is Google's \"good\" threshold for Largest Contentful Paint, and keep the whole page under about 1 MB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a fast website cost more?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not when it is planned from the start. Resizing images, using fewer scripts and choosing good hosting are part of normal work. Making a slow site fast afterwards costs more than building it light."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is cheap hosting enough for a small business website in Beirut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a simple company site, static hosting on a CDN is often cheap or free and faster than a cheap shared server. What matters most is that the domain and hosting account are in your name."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="mark" href="/"><span class="logo-glow"><img class="mark-logo" src="/assets/logo-mark-glow.png" width="140" height="48" alt=""></span>Ahmad El Lahib</a>
+    <div class="links"><a href="/android-app-developer-lebanon/">Android apps</a><a href="/website-developer-lebanon/">Websites</a><a href="/windows-app-developer-lebanon/">Windows apps</a><a href="/blog/" aria-current="page">Blog</a><a href="/#contact">Contact</a><a class="lang-switch" href="/ar/blog/web-development-beirut-fast-websites/" lang="ar" hreflang="ar">العربية</a></div>
+  </nav>
+  <div class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a></div>
+
+  <header class="hero">
+    <span class="meta">Published 2 December 2026 · 6 min read</span>
+    <h1>Web development in Beirut: websites that load fast on Lebanese phones</h1>
+    <p class="lede">Most people who look up your business in Beirut will open your website on a phone, often on mobile data. This guide explains why speed matters more in Lebanon, what usually makes websites slow, and how to check your own site in ten minutes.</p>
+    <span class="meta">By Ahmad El Lahib · freelance web developer in Baabda, Lebanon.</span>
+  </header>
+
+  <section class="article">
+<div class="answer">
+<p><b>Short answer:</b> most people in Beirut will open your website on a phone, often on prepaid mobile data and a connection that drops when the power switches. A good website for Lebanon shows its first screen in about <b>two seconds</b> on that connection, weighs well <b>under 1 MB</b>, and puts the call and WhatsApp buttons where a thumb can reach them. Google measures the same things on phones, so a fast site also starts with a better chance in search.</p>
+</div>
+
+<h2>Why speed matters more for a website in Lebanon</h2>
+<ul>
+<li><b>Phones first:</b> most visitors to a local business website arrive on a phone, often straight from Google Maps or a link shared on WhatsApp.</li>
+<li><b>Data costs money:</b> on prepaid mobile data, your visitor pays for every heavy page. A 5 MB homepage is a cost before they read a word.</li>
+<li><b>Unstable connections:</b> 4G slows down in crowded areas, and home Wi-Fi drops when the electricity switches between the state supply, the generator and the UPS. Light pages survive this; heavy ones time out.</li>
+<li><b>Google looks at your phone version:</b> Google indexes the mobile version of a site and uses page experience signals (Core Web Vitals) as part of ranking. Speed alone won't put you first, but a slow site starts behind.</li>
+</ul>
+
+<h2>What usually makes a website slow</h2>
+<ul>
+<li>Photos uploaded straight from a phone or camera, several megabytes each, shown at a fraction of that size.</li>
+<li>Page builders and themes that load large scripts and styles on every page, even where they are not used.</li>
+<li>Image sliders and background videos on the first screen.</li>
+<li>An embedded map, a chat widget, social media feeds and several tracking scripts on every page.</li>
+<li>Many fonts and font weights. Arabic fonts are larger than Latin ones, so bilingual sites suffer more.</li>
+<li>Cheap hosting with a slow server and no CDN.</li>
+</ul>
+<p>None of this shows on a laptop on fast office Wi-Fi. That is why so many sites look fine at the developer's desk and feel slow to customers.</p>
+
+<h2>Targets I use for a website in Lebanon</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th scope="col">Measure</th><th scope="col">Target</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><th scope="row">Largest Contentful Paint<small>main content visible</small></th><td class="num">under 2.5 s</td><td>Google's "good" threshold, on mobile</td></tr>
+<tr><th scope="row">Cumulative Layout Shift<small>page jumping while it loads</small></th><td class="num">under 0.1</td><td>Google's "good" threshold; prevents wrong taps</td></tr>
+<tr><th scope="row">Interaction to Next Paint<small>reaction to a tap</small></th><td class="num">under 200 ms</td><td>Google's "good" threshold</td></tr>
+<tr><th scope="row">First screen<small>HTML, styles, fonts, first image</small></th><td class="num">about 200 KB</td><td>Opens on weak 4G</td></tr>
+<tr><th scope="row">One photo</th><td class="num">100–200 KB</td><td>Resized to the size it is shown</td></tr>
+<tr><th scope="row">Whole page</th><td class="num">under 1 MB</td><td>Cheap on prepaid data</td></tr>
+</tbody>
+</table>
+</div>
+<p>The first three are Google's Core Web Vitals. The other three are my own working budget, not an official rule.</p>
+
+<h2>How I build to these targets</h2>
+<ul>
+<li><b>Hand-written pages, no page builder.</b> The HTML of my own web development page is about 7 KB compressed, and the shared stylesheet about 3 KB.</li>
+<li><b>Images resized and compressed</b> to their display size, with width and height set, and loaded only when the visitor scrolls to them.</li>
+<li><b>One font family</b>, only the weights in use; the Arabic font loads only on Arabic pages.</li>
+<li><b>Space reserved</b> for anything that loads late, so the page doesn't jump. On my own homepage this took the layout shift from 0.19 to 0.</li>
+<li><b>Static hosting on a global CDN</b>, so pages come from a server near the visitor and keep working when traffic spikes.</li>
+<li><b>Thumb-friendly actions:</b> tap-to-call and WhatsApp buttons, and a link to Google Maps instead of a heavy map on every page.</li>
+</ul>
+
+<h2>8 checks you can run on your own website</h2>
+<ol>
+<li><b>Open it on your phone on mobile data</b>, not Wi-Fi, where the signal is average. Count the seconds until you can read and tap.</li>
+<li><b>Run PageSpeed Insights</b> (pagespeed.web.dev) and read the <b>Mobile</b> tab, not Desktop.</li>
+<li><b>Check the Core Web Vitals assessment</b> at the top of that report: passed or failed.</li>
+<li><b>Open one big photo in a new tab</b> and check its size. Several megabytes means it is too heavy.</li>
+<li><b>Scroll while it loads.</b> If text jumps when images or banners appear, the layout shift is too high.</li>
+<li><b>Tap the phone number and the WhatsApp button.</b> Each should open the dialer or the chat in one tap.</li>
+<li><b>Open the Arabic version</b>, if you have one: menus, numbers and forms should read right to left, and the Arabic font should appear without a flash of broken text.</li>
+<li><b>Try the phone's own browser</b>, such as Samsung Internet, not only Chrome. Its dark mode and layout can differ.</li>
+</ol>
+
+<h2>Fix or rebuild a slow website?</h2>
+<p>If the site is a few pages with heavy photos, compressing the images and removing unused widgets can be enough. If it runs on a heavy builder or theme that loads megabytes on every page, tuning helps less, and rebuilding the important pages lean is often cheaper than fighting the template. Whoever you hire, ask them to open a site they built on your phone and show you its PageSpeed mobile result.</p>
+
+<h2>Where I fit</h2>
+<p>I'm a freelance web developer in Baabda, next to Beirut. I build company websites, landing pages and bilingual Arabic/English sites to the targets above, and you keep the domain, the code and the accounts. I don't build websites that take card payments; orders go to WhatsApp or cash on delivery.</p>
+<p>See prices and live work on <a href="/website-developer-lebanon/">web development in Beirut and Lebanon</a>, read <a href="/blog/website-cost-lebanon/">how much a website costs in Lebanon</a> and <a href="/blog/prepare-website-project/">what to prepare before you hire a web developer</a>, or describe your project in the <a href="/project-request/">project request form</a>.</p>
+
+    <h2>FAQ</h2>
+    <div class="faq"><details><summary>Why is my website slow on phones in Lebanon?</summary><p>Usually heavy photos, page-builder scripts, sliders and embeds that were never tested on mobile data. On a laptop on office Wi-Fi they don't show; on a phone on 4G they do. Test on mobile data and run PageSpeed Insights on the Mobile tab to see what is heavy.</p></details><details><summary>Does website speed affect Google ranking?</summary><p>Yes, as one signal among many. Google indexes the mobile version of your site and uses Core Web Vitals as part of page experience. Content, relevance and reviews matter more, but a slow site also loses visitors before they contact you.</p></details><details><summary>How fast should a website load in Lebanon?</summary><p>Aim for the main content to appear within about 2.5 seconds on a phone on mobile data, which is Google's "good" threshold for Largest Contentful Paint, and keep the whole page under about 1 MB.</p></details><details><summary>Does a fast website cost more?</summary><p>Not when it is planned from the start. Resizing images, using fewer scripts and choosing good hosting are part of normal work. Making a slow site fast afterwards costs more than building it light.</p></details><details><summary>Is cheap hosting enough for a small business website in Beirut?</summary><p>For a simple company site, static hosting on a CDN is often cheap or free and faster than a cheap shared server. What matters most is that the domain and hosting account are in your name.</p></details></div>
+  </section>
+
+  <section class="contact-sec" aria-labelledby="contact-h">
+    <div class="contact">
+      <h2 id="contact-h">Want a website that is fast on phones?</h2>
+      <p>Tell me what your website should do and which pages you need. I reply within one working day with questions or a first estimate.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/96171312535">Message me on WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:ahmad@ahmadellahib.dev">Email me</a>
+        <a class="btn btn-ghost" href="/project-request/">Fill the project request form</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 <a href="/">Ahmad El Lahib</a> · Freelance developer in Baabda, Lebanon</span>
+    <span class="more"><a href="/blog/">Blog</a> · <span class="ltr">+961 71 312 535</span></span>
+  </footer>
+</div>
+<a class="wa" href="https://wa.me/96171312535" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-.8.8a4 4 0 0 1-1.9-1.9l.8-.8-1-2L9 9.5z" fill="currentColor" stroke="none"/></svg></a>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b0c5ae7c3c414172b4d238d3b7402cc6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
