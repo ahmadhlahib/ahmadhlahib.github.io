@@ -14,6 +14,7 @@ Start a project: [Project request form](https://ahmadellahib.dev/project-request
 - [Hire a remote Android developer](https://ahmadellahib.dev/hire-remote-android-developer/): works remotely with teams in Europe, the Gulf and North America on Beirut time (UTC+2/+3), in English, Arabic and French; fixed price or day rate. Arabic version for Gulf clients: https://ahmadellahib.dev/ar/hire-remote-android-developer/
 - [Freelance Kotlin Multiplatform developer](https://ahmadellahib.dev/kotlin-multiplatform-developer/): one Kotlin codebase for Android and iOS (Compose Multiplatform), shipped in production.
 - [Arabic app developer: RTL and Arabic localization](https://ahmadellahib.dev/arabic-rtl-app-developer/): native Arabic speaker; right-to-left audits and bilingual Arabic/English apps and websites.
+- [KYC solution developer: eKYC, ID scan and face match](https://ahmadellahib.dev/kyc-solution-developer/): complete KYC for Android, iOS and web platforms: ID scan and OCR (Lebanese ID, passports, Gulf residence permits, Arabic fields recorded in English), document checks, liveness selfie, face match, age rules, duplicate checks against existing users, face login, back-office review, API/webhook integration, cloud or on-premises; built around an independently tested verification engine. Arabic: https://ahmadellahib.dev/ar/kyc-solution-developer/
 
 ## Quick facts
 
