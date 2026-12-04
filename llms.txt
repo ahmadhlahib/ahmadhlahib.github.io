@@ -9,7 +9,7 @@ Start a project: [Project request form](https://ahmadellahib.dev/project-request
 ## Services
 
 - [Freelance Android App Developer in Lebanon](https://ahmadellahib.dev/android-app-developer-lebanon/): native Kotlin and Jetpack Compose apps for businesses in Beirut and across Lebanon.
-- [Freelance Website Developer in Lebanon](https://ahmadellahib.dev/website-developer-lebanon/): fast, mobile-friendly company websites, landing pages and web apps.
+- [Freelance Web Developer in Lebanon](https://ahmadellahib.dev/website-developer-lebanon/): fast, mobile-friendly company websites, landing pages and web apps.
 - [Freelance Windows App Developer in Lebanon](https://ahmadellahib.dev/windows-app-developer-lebanon/): C#, .NET and WPF apps for back-office work, dashboards and tools that connect to printers, scanners and serial or USB devices.
 - [Hire a remote Android developer](https://ahmadellahib.dev/hire-remote-android-developer/): works remotely with teams in Europe, the Gulf and North America on Beirut time (UTC+2/+3), in English, Arabic and French; fixed price or day rate. Arabic version for Gulf clients: https://ahmadellahib.dev/ar/hire-remote-android-developer/
 - [Freelance Kotlin Multiplatform developer](https://ahmadellahib.dev/kotlin-multiplatform-developer/): one Kotlin codebase for Android and iOS (Compose Multiplatform), shipped in production.
