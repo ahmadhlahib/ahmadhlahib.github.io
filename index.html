@@ -678,7 +678,119 @@ footer { align-items: center; }
   .logo-glow .mark-logo { filter: drop-shadow(0 0 1px rgba(0,0,0,.35)) drop-shadow(0 0 8px rgba(28,140,240,.7)); }
   .logo-glow::after { display: none; }
 }
+
+/* ================= 2026-12 "expert" layer: circuit hero, intro film, build terminal ================= */
+:root { --brand-blue: #1C8CF0; --brand-gold: #E8A804; }
+
+/* nav call to action */
+.nav-cta {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 999px; white-space: nowrap;
+  font: 600 14px var(--body); color: #fff; text-decoration: none; position: relative; overflow: hidden; isolation: isolate;
+  background: linear-gradient(100deg, var(--brand-blue), #3E5BF0 55%, var(--brand-gold)); background-size: 180% 100%;
+  box-shadow: 0 10px 24px -12px color-mix(in srgb, var(--brand-blue) 80%, transparent);
+  transition: transform .3s var(--ease), background-position .6s var(--ease), box-shadow .3s;
+}
+.nav-cta:hover { transform: translateY(-2px); background-position: 100% 0; box-shadow: 0 14px 28px -12px color-mix(in srgb, var(--brand-gold) 80%, transparent); }
+.nav-cta span { transition: transform .3s var(--ease); }
+.nav-cta:hover span { transform: translateX(3px); }
+
+/* circuit board behind the hero (canvas, drawn by JS) */
+.hero { position: relative; isolation: isolate; }
+.circuit {
+  position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none;
+  -webkit-mask-image: radial-gradient(ellipse 75% 80% at 72% 50%, #000 35%, transparent 78%);
+          mask-image: radial-gradient(ellipse 75% 80% at 72% 50%, #000 35%, transparent 78%);
+  opacity: 0; transition: opacity 1.2s var(--ease);
+}
+.circuit.on { opacity: 1; }
+@media (max-width: 900px) {
+  .circuit { -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 78%, #000 30%, transparent 80%); mask-image: radial-gradient(ellipse 90% 60% at 50% 78%, #000 30%, transparent 80%); }
+}
+
+/* numbered section labels */
+body { counter-reset: sec; }
+.sec-head .eyebrow::before { counter-increment: sec; content: counter(sec, decimal-leading-zero) " / "; color: var(--accent); }
+
+/* intro film */
+.film {
+  position: relative; border-radius: 22px; overflow: hidden; isolation: isolate; background: #060C11;
+  aspect-ratio: 16 / 9; box-shadow: 0 40px 80px -40px rgba(6, 12, 17, .75);
+}
+.film::before {   /* turning blue/gold border */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 2px; z-index: 3; pointer-events: none;
+  background: conic-gradient(from var(--a), var(--brand-blue), transparent 30%, var(--brand-gold) 50%, transparent 80%, var(--brand-blue));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+          mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: spin 6s linear infinite;
+}
+.film video { display: block; width: 100%; height: 100%; object-fit: cover; background: #060C11; }
+.film-play, .film-end {
+  position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; align-content: center; gap: 18px;
+  border: 0; padding: 0; margin: 0; cursor: pointer; color: #fff; font: inherit;
+  background: radial-gradient(ellipse at 50% 55%, rgba(6,12,17,.05), rgba(6,12,17,.55) 85%);
+}
+.film-play[hidden], .film-end[hidden] { display: none !important; }
+.film-btn {
+  position: relative; width: clamp(70px, 9vw, 96px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--brand-blue), #3E5BF0 55%, var(--brand-gold));
+  box-shadow: 0 20px 50px -14px rgba(28,140,240,.9); transition: transform .4s var(--ease);
+}
+.film-btn::before, .film-btn::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); animation: ripple 2.6s cubic-bezier(0,0,.2,1) infinite; }
+.film-btn::after { animation-delay: 1.3s; }
+@keyframes ripple { from { transform: scale(1); opacity: .9; } to { transform: scale(1.9); opacity: 0; } }
+.film-btn svg { width: 38%; height: 38%; margin-left: 8%; }
+.film-play:hover .film-btn, .film-play:focus-visible .film-btn { transform: scale(1.08); }
+.film-meta {
+  font: 500 13.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: 8px 14px; border-radius: 999px;
+  background: rgba(6,12,17,.55); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.18);
+}
+.film-end { cursor: default; background: rgba(6,12,17,.72); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.film-end h3 { font-size: clamp(22px, 3vw, 34px); text-align: center; padding-inline: 20px; }
+.film-end .cta-row { justify-content: center; }
+.film-end .btn-ghost { color: #fff; border-color: rgba(255,255,255,.6); }
+.film-end .btn-primary { background: #fff; color: #060C11; border-color: #fff; }
+.film-end .btn-primary:hover { background: var(--brand-gold); border-color: var(--brand-gold); color: #060C11; }
+.film-facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; font: 500 13.5px var(--mono); color: var(--muted); }
+.film-facts span::before { content: "▸ "; color: var(--brand-gold); }
+
+/* build terminal in "How I work" */
+.term {
+  margin-top: clamp(32px, 5vw, 48px); border-radius: 16px; overflow: hidden; background: #0B1117; color: #D7E3EE;
+  border: 1px solid #1E2A35; box-shadow: 0 30px 60px -34px rgba(6,12,17,.8);
+}
+.term-bar { display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: #111A22; border-bottom: 1px solid #1E2A35; font: 500 12.5px var(--mono); color: #7F93A6; }
+.term-bar i { width: 11px; height: 11px; border-radius: 50%; background: #FF5F57; }
+.term-bar i:nth-child(2) { background: #FEBC2E; } .term-bar i:nth-child(3) { background: #28C840; }
+.term-bar b { margin-left: 8px; font-weight: 500; }
+.term-body { margin: 0; padding: 18px 20px 22px; font: 14px/1.75 var(--mono); white-space: pre; overflow-x: auto; min-height: 15.5em; }
+.term .p { color: var(--brand-gold); } .term .k { color: #7CC4FF; } .term .ok { color: #3DDB8E; } .term .dim { color: #6C8193; }
+.term .cur { display: inline-block; width: .6em; height: 1.1em; vertical-align: -.2em; background: #7CC4FF; animation: caret 1s steps(1) infinite; }
+
+/* turning gradient border on project + credential cards */
+.case::before, .cred::before {
+  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1.5px; pointer-events: none; opacity: 0; transition: opacity .35s;
+  background: conic-gradient(from var(--a), var(--brand-blue), transparent 35%, var(--brand-gold) 55%, transparent 85%, var(--brand-blue));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+          mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: spin 4s linear infinite;
+}
+.case:hover::before, .cred:hover::before { opacity: 1; }
+
+@media (max-width: 700px) {
+  .nav-cta { order: 2; margin-left: auto; padding: 8px 13px; font-size: 13.5px; }
+  .film { border-radius: 16px; }
+  .film-meta { font-size: 11.5px; }
+  .term-body { font-size: 12.5px; padding: 14px 14px 18px; }
+}
+@media (max-width: 520px) { .nav-cta { display: none; } .logo-glow .mark-logo { height: 38px; } .mark { gap: 8px; font-size: 17px; } }
+@media (prefers-reduced-motion: reduce) {
+  .circuit { opacity: 1; }
+  .film::before { background: linear-gradient(120deg, var(--brand-blue), var(--brand-gold)); }
+}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Ahmad El Lahib · Freelance developer in Lebanon · 30-second intro","description":"From an idea on a napkin to an app in your hand: mobile apps, websites, Windows apps and AI, built in Beirut by senior software engineer Ahmad El Lahib.","thumbnailUrl":"https://ahmadellahib.dev/assets/video/intro-poster.jpg","uploadDate":"2026-12-07","duration":"PT30S","contentUrl":"https://ahmadellahib.dev/assets/video/ahmad-el-lahib-intro-720p.mp4","embedUrl":"https://ahmadellahib.dev/#intro","publisher":{"@type":"Person","name":"Ahmad El Lahib","url":"https://ahmadellahib.dev/"}}
+</script>
 </head>
 <body>
 <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -698,10 +810,12 @@ footer { align-items: center; }
       <a href="/blog/">Blog</a>
       <a href="/ar/" lang="ar" hreflang="ar">العربية</a>
     </div>
+    <a class="nav-cta" href="/project-request/">Start a project <span aria-hidden="true">→</span></a>
     <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch theme"></button>
   </nav>
 
   <header class="hero" id="top">
+    <canvas class="circuit" aria-hidden="true"></canvas>
     <div class="hero-copy">
       <span class="hello"><span class="wave" aria-hidden="true">👋</span><span><span id="hello-text">Hi there</span>, I'm Ahmad</span></span>
       <span class="eyebrow">Senior Android Developer at areeba · Payment terminals, EMV &amp; POS apps · AI-assisted development · Freelance Android, Windows &amp; web apps</span>
@@ -743,6 +857,30 @@ footer { align-items: center; }
       <button class="reprint" type="button"><span class="pr" aria-hidden="true">🖨️</span><span class="reprint-label">Print me another</span></button>
     </div>
   </header>
+
+  <section id="intro" aria-labelledby="intro-h">
+    <div class="sec-head">
+      <div><span class="eyebrow">30-second intro</span><h2 id="intro-h" style="margin-top:12px">From a napkin sketch to an <span class="scribble">app in your hand</span></h2></div>
+      <p>A short film about how I work: your idea, my code, built in Beirut and delivered worldwide. Press play, sound on.</p>
+    </div>
+    <div class="film">
+      <video id="intro-video" controls preload="none" playsinline width="1280" height="720" poster="/assets/video/intro-poster.jpg" aria-label="30-second intro film: Ahmad El Lahib, freelance app and website developer">
+        <source src="/assets/video/ahmad-el-lahib-intro-720p.mp4" type="video/mp4">
+      </video>
+      <button class="film-play" type="button" hidden aria-label="Play the 30-second intro film">
+        <span class="film-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5z"/></svg></span>
+        <span class="film-meta">Watch the intro · 0:30 · sound on</span>
+      </button>
+      <div class="film-end" hidden>
+        <h3>Have an idea? Let's build it.</h3>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/project-request/">Start a project</a>
+          <button class="btn btn-ghost film-replay" type="button">Watch again</button>
+        </div>
+      </div>
+    </div>
+    <div class="film-facts"><span>Mobile apps</span><span>Websites</span><span>Windows apps</span><span>AI features</span><span>Built in Beirut, delivered worldwide</span></div>
+  </section>
 
   <section id="about" aria-labelledby="about-h">
     <div class="about">
@@ -1043,6 +1181,16 @@ footer { align-items: center; }
       <div class="step"><span class="ico" aria-hidden="true">📝</span><h3>Proposal</h3><p>A written scope with screens, milestones and a fixed price or a day rate — your choice.</p></div>
       <div class="step"><span class="ico" aria-hidden="true">🔨</span><h3>Build</h3><p>Working builds every week or two, so you can test early and steer.</p></div>
       <div class="step"><span class="ico rocket" aria-hidden="true">🚀</span><h3>Handover</h3><p>Store or installer release, source code, and notes your team can maintain.</p></div>
+    </div>
+    <div class="term" role="img" aria-label="A terminal running the project pipeline: brief, design, build, test and release all pass, and the app ships to Google Play and the App Store.">
+      <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><b>ship.sh — ahmad@beirut</b></div>
+      <pre class="term-body" aria-hidden="true"><code data-term><span class="p">$</span> ./ship --project <span class="k">your-app</span>
+<span class="dim">→</span> brief      requirements and screens agreed        <span class="ok">✓</span>
+<span class="dim">→</span> design     UI in English + Arabic (RTL)           <span class="ok">✓</span>
+<span class="dim">→</span> build      Kotlin · Compose · Multiplatform       <span class="ok">✓</span>
+<span class="dim">→</span> test       unit tests + real devices, all green   <span class="ok">✓</span>
+<span class="dim">→</span> release    Google Play · App Store · web          <span class="ok">✓</span>
+<span class="ok">✔ Shipped.</span> <span class="dim">Next: small updates every one or two weeks.</span></code></pre>
     </div>
   </section>
 
@@ -1516,6 +1664,162 @@ footer { align-items: center; }
       }
     });
   })();
+</script>
+<script>
+/* 2026-12 expert layer: intro film, circuit hero, build terminal, decoding section labels */
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var hasIO = 'IntersectionObserver' in window;
+
+  /* ---- intro film: poster + big play button; the video only downloads on click ---- */
+  var v = document.getElementById('intro-video');
+  if (v) {
+    var play = document.querySelector('.film-play'), end = document.querySelector('.film-end'), again = document.querySelector('.film-replay');
+    v.removeAttribute('controls'); play.hidden = false;
+    var start = function () { play.hidden = true; end.hidden = true; v.controls = true; v.currentTime = 0; var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    play.addEventListener('click', start);
+    if (again) again.addEventListener('click', start);
+    v.addEventListener('ended', function () { v.controls = false; end.hidden = false; });
+  }
+
+  /* ---- circuit board behind the hero: traces + chips, blue/gold pulses run along them ---- */
+  var cv = document.querySelector('.circuit');
+  if (cv && cv.getContext) {
+    var ctx = cv.getContext('2d'), hero = cv.parentElement, base = document.createElement('canvas'), bctx = base.getContext('2d');
+    var W = 0, H = 0, dpr = 1, traces = [], pulses = [], running = false, visible = true, last = 0, raf = 0, lastSpawn = 0;
+    var dark = function () { var t = document.documentElement.getAttribute('data-theme'); return t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches; };
+    var BLUE = [28, 140, 240], GOLD = [232, 168, 4];
+    var rnd = function (a, b) { return a + Math.random() * (b - a); };
+    function seg(p) { var L = 0, out = [0]; for (var i = 1; i < p.length; i++) { L += Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]); out.push(L); } return out; }
+    function at(tr, d) {
+      var c = tr.c, p = tr.p; if (d <= 0) return p[0]; if (d >= tr.len) return p[p.length - 1];
+      for (var i = 1; i < c.length; i++) if (c[i] >= d) { var f = (d - c[i - 1]) / (c[i] - c[i - 1]); return [p[i - 1][0] + (p[i][0] - p[i - 1][0]) * f, p[i - 1][1] + (p[i][1] - p[i - 1][1]) * f]; }
+      return p[p.length - 1];
+    }
+    function build() {
+      W = cv.clientWidth; H = cv.clientHeight; if (!W || !H) return;
+      dpr = Math.min(2, window.devicePixelRatio || 1);
+      cv.width = base.width = Math.round(W * dpr); cv.height = base.height = Math.round(H * dpr);
+      var G = W < 600 ? 22 : 28, n = Math.min(110, Math.round(W * H / 7000)), dirs = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]];
+      traces = [];
+      for (var k = 0; k < n; k++) {
+        var x = Math.round(rnd(0, W) / G) * G, y = Math.round(rnd(0, H) / G) * G, pts = [[x, y]], d = dirs[(Math.random() * 4) | 0];
+        var segs = 2 + ((Math.random() * 4) | 0);
+        for (var s = 0; s < segs; s++) {
+          var len = (1 + ((Math.random() * 4) | 0)) * G; x += d[0] * len; y += d[1] * len; pts.push([x, y]);
+          d = Math.random() < .5 ? dirs[(Math.random() * 4) | 0] : dirs[4 + ((Math.random() * 4) | 0)];
+        }
+        var tr = { p: pts, c: seg(pts) }; tr.len = tr.c[tr.c.length - 1]; traces.push(tr);
+      }
+      paint();
+    }
+    function paint() {
+      var dk = dark(), line = dk ? 'rgba(130,175,255,.17)' : 'rgba(28,70,170,.15)', pad = dk ? 'rgba(232,168,4,.45)' : 'rgba(190,130,0,.4)';
+      bctx.setTransform(dpr, 0, 0, dpr, 0, 0); bctx.clearRect(0, 0, W, H);
+      bctx.lineWidth = 1.2; bctx.lineJoin = 'round'; bctx.strokeStyle = line;
+      traces.forEach(function (t) { bctx.beginPath(); t.p.forEach(function (q, i) { i ? bctx.lineTo(q[0], q[1]) : bctx.moveTo(q[0], q[1]); }); bctx.stroke(); });
+      bctx.strokeStyle = pad; bctx.lineWidth = 1.4;
+      traces.forEach(function (t) { [t.p[0], t.p[t.p.length - 1]].forEach(function (q) { bctx.beginPath(); bctx.arc(q[0], q[1], 2.6, 0, 7); bctx.stroke(); }); });
+      // a few "chips" with pins
+      var chips = Math.max(2, Math.round(W / 420));
+      for (var i = 0; i < chips; i++) {
+        var cw = rnd(46, 74), ch = rnd(30, 46), cx = rnd(W * .45, W - cw - 10), cy = rnd(10, H - ch - 10);
+        bctx.fillStyle = dk ? 'rgba(20,40,70,.55)' : 'rgba(28,70,170,.06)'; bctx.strokeStyle = line; bctx.lineWidth = 1.2;
+        bctx.beginPath(); if (bctx.roundRect) bctx.roundRect(cx, cy, cw, ch, 5); else bctx.rect(cx, cy, cw, ch); bctx.fill(); bctx.stroke();
+        for (var px = cx + 7; px < cx + cw - 4; px += 8) { bctx.beginPath(); bctx.moveTo(px, cy); bctx.lineTo(px, cy - 6); bctx.moveTo(px, cy + ch); bctx.lineTo(px, cy + ch + 6); bctx.stroke(); }
+      }
+      draw(0);
+    }
+    function spawn(tr) {
+      tr = tr || traces[(Math.random() * traces.length) | 0]; if (!tr) return;
+      pulses.push({ t: tr, d: 0, v: rnd(70, 150), col: Math.random() < .62 ? BLUE : GOLD });
+    }
+    function draw(dt) {
+      ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); ctx.drawImage(base, 0, 0);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineCap = 'round';
+      for (var i = pulses.length - 1; i >= 0; i--) {
+        var P = pulses[i]; P.d += P.v * dt;
+        var tail = Math.max(0, P.d - 46), head = Math.min(P.d, P.t.len), c = P.col;
+        if (tail >= P.t.len) { pulses.splice(i, 1); continue; }
+        var steps = 7;
+        for (var s = 0; s < steps; s++) {
+          var a = at(P.t, tail + (head - tail) * s / steps), b = at(P.t, tail + (head - tail) * (s + 1) / steps);
+          ctx.strokeStyle = 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + (0.12 + 0.75 * (s + 1) / steps).toFixed(2) + ')';
+          ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
+        }
+        if (P.d <= P.t.len) {
+          var h = at(P.t, head), g = ctx.createRadialGradient(h[0], h[1], 0, h[0], h[1], 9);
+          g.addColorStop(0, 'rgba(255,255,255,.95)'); g.addColorStop(.35, 'rgba(' + c.join(',') + ',.85)'); g.addColorStop(1, 'rgba(' + c.join(',') + ',0)');
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(h[0], h[1], 9, 0, 7); ctx.fill();
+        }
+      }
+    }
+    function loop(ts) {
+      if (!running) return;
+      var dt = last ? Math.min(.05, (ts - last) / 1000) : 0; last = ts;
+      if (pulses.length < Math.min(16, 4 + traces.length / 8) && Math.random() < .08) spawn();
+      draw(dt); raf = requestAnimationFrame(loop);
+    }
+    function setRun() {
+      var go = visible && !document.hidden && !reduce;
+      if (go && !running) { running = true; last = 0; raf = requestAnimationFrame(loop); }
+      if (!go && running) { running = false; cancelAnimationFrame(raf); }
+    }
+    build(); cv.classList.add('on');
+    var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { if (cv.clientWidth !== W) build(); }, 200); });
+    new MutationObserver(paint).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    var mq = window.matchMedia('(prefers-color-scheme: dark)'); if (mq.addEventListener) mq.addEventListener('change', paint);
+    if (hasIO) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; setRun(); }).observe(hero);
+    document.addEventListener('visibilitychange', setRun);
+    if (fine && !reduce) hero.addEventListener('pointermove', function (e) {
+      var now = performance.now(); if (now - lastSpawn < 90 || !running) return; lastSpawn = now;
+      var r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, best = null, bd = 1e9;
+      traces.forEach(function (t) { var q = t.p[0], dd = (q[0] - mx) * (q[0] - mx) + (q[1] - my) * (q[1] - my); if (dd < bd) { bd = dd; best = t; } });
+      if (best && bd < 160 * 160) spawn(best);
+    });
+    setRun();
+  }
+
+  /* ---- build terminal types itself when it scrolls into view ---- */
+  var code = document.querySelector('[data-term]');
+  if (code && !reduce && hasIO) {
+    var lines = code.innerHTML.split('\n'); code.innerHTML = '<span class="cur"></span>';
+    var tio = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return; tio.disconnect();
+      var first = document.createElement('div'); first.innerHTML = lines[0]; var cmd = first.textContent, i = 0, out = '';
+      (function type() {
+        if (i <= cmd.length) { code.innerHTML = '<span class="p">$</span>' + cmd.slice(1, i) + '<span class="cur"></span>'; i++; return setTimeout(type, 38); }
+        out = lines[0]; var n = 1;
+        (function next() {
+          code.innerHTML = out + (n < lines.length ? '\n<span class="dim">  running…</span>' : '') + '<span class="cur"></span>';
+          if (n >= lines.length) return;
+          setTimeout(function () { out += '\n' + lines[n]; n++; next(); }, n === lines.length - 1 ? 700 : 520);
+        })();
+      })();
+    }, { threshold: .45 });
+    tio.observe(code);
+  }
+
+  /* ---- section labels decode like a terminal the first time they appear ---- */
+  if (!reduce && hasIO) {
+    var glyphs = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&*<>/';
+    var eio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return; eio.unobserve(e.target);
+        var el = e.target, final = el.textContent, f = 0, total = 16;
+        el.setAttribute('aria-label', final);
+        (function tick() {
+          var keep = Math.floor(final.length * f / total), s = '';
+          for (var k = 0; k < final.length; k++) s += (k < keep || final[k] === ' ') ? final[k] : glyphs[(Math.random() * glyphs.length) | 0];
+          el.textContent = s; f++;
+          if (f <= total) setTimeout(tick, 40); else { el.textContent = final; el.removeAttribute('aria-label'); }
+        })();
+      });
+    }, { threshold: 1 });
+    document.querySelectorAll('.sec-head .eyebrow').forEach(function (el) { eio.observe(el); });
+  }
+})();
 </script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b0c5ae7c3c414172b4d238d3b7402cc6"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
