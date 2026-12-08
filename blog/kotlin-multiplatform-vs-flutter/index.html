@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kotlin Multiplatform vs Flutter vs native apps in 2026</title>
+<meta name="description" content="Kotlin Multiplatform, Flutter or two native apps? Cost, look and feel, team, risk and when each fits, from a senior Android developer who ships KMP apps.">
+<link rel="canonical" href="https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/">
+<link rel="alternate" hreflang="en" href="https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/">
+<link rel="alternate" hreflang="ar" href="https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/">
+<link rel="alternate" hreflang="x-default" href="https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Ahmad El Lahib">
+<meta property="og:title" content="Kotlin Multiplatform vs Flutter vs native apps in 2026 · Ahmad El Lahib">
+<meta property="og:description" content="Kotlin Multiplatform, Flutter or two native apps? Cost, look and feel, team, risk and when each fits, from a senior Android developer who ships KMP apps.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmad El Lahib">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://ahmadellahib.dev/assets/og-banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/">
+<meta property="article:published_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F5F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/pages.css?v=work1">
+<style>
+.article { max-width: 70ch; }
+.article h2 { font-size: clamp(24px, 3vw, 30px); margin: 36px 0 12px; }
+.article p, .article li { color: var(--ink); }
+.article p + p { margin-top: 12px; }
+.article ul, .article ol { padding-inline-start: 22px; display: grid; gap: 8px; margin: 12px 0; }
+.meta { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+html[lang="ar"] .meta { font-family: var(--body); }
+.answer { background: var(--accent-soft); border-radius: 14px; padding: 18px 20px; }
+.answer p { color: var(--ink); }
+.table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--rule); border-radius: 14px; background: var(--sheet); }
+.article table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.article th, .article td { text-align: start; padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.article tr:last-child td, .article tr:last-child th { border-bottom: 0; }
+.article thead th { font-size: 13px; color: var(--muted); font-weight: 600; }
+.article tbody th { font-weight: 600; }
+.article td small, .article th small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; margin-top: 2px; }
+.article .num { white-space: nowrap; font-weight: 600; }
+@media (max-width: 420px) { .article th, .article td { padding: 9px 8px; font-size: 14px; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/#post",
+      "headline": "Kotlin Multiplatform vs Flutter vs native apps: which should you choose in 2026?",
+      "description": "Kotlin Multiplatform, Flutter or two native apps? Cost, look and feel, team, risk and when each fits, from a senior Android developer who ships KMP apps.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "url": "https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/",
+      "mainEntityOfPage": "https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/",
+      "image": "https://ahmadellahib.dev/assets/ahmad-el-lahib-square.jpg",
+      "author": {
+        "@id": "https://ahmadellahib.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://ahmadellahib.dev/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ahmadellahib.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://ahmadellahib.dev/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Kotlin Multiplatform vs Flutter vs native apps in 2026",
+          "item": "https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Kotlin Multiplatform better than Flutter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neither is better for every app. Kotlin Multiplatform is the stronger choice when you already have a Kotlin Android app, need direct hardware access or want native screens. Flutter is the stronger choice for a new app with one custom design on both platforms and a team that knows Dart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Kotlin Multiplatform ready for production in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Kotlin Multiplatform is stable, Google supports it for sharing code between Android and iOS, and Compose Multiplatform for iOS is stable. Companies use it in production apps, and I have shipped one myself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much cheaper is one shared codebase than two native apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a typical business app, adding iPhone with Kotlin Multiplatform or Flutter adds roughly 30 to 50 percent to the cost of an Android-only app. Two separate native apps cost close to double, and you pay for both teams again with every update."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my existing Android app become an iPhone app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If it is written in Kotlin with a reasonably clean structure, usually yes. The networking, data and business rules move into a shared Kotlin Multiplatform module, then the iPhone app is built on top. A short code review shows what can be shared as it is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a Kotlin Multiplatform app feel native on iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can. You can share screens with Compose Multiplatform, keep fully native SwiftUI screens on iOS, or mix both, so you decide how native each part of the app should feel."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="mark" href="/"><span class="logo-glow"><img class="mark-logo" src="/assets/logo-mark-glow.png" width="140" height="48" alt=""></span>Ahmad El Lahib</a>
+    <div class="links"><a href="/android-app-developer-lebanon/">Android apps</a><a href="/website-developer-lebanon/">Websites</a><a href="/windows-app-developer-lebanon/">Windows apps</a><a href="/blog/" aria-current="page">Blog</a><a href="/#contact">Contact</a><a class="lang-switch" href="/ar/blog/kotlin-multiplatform-vs-flutter/" lang="ar" hreflang="ar">العربية</a></div>
+  </nav>
+  <div class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a></div>
+
+  <header class="hero">
+    <span class="meta">Published 8 December 2026 · 7 min read</span>
+    <h1>Kotlin Multiplatform vs Flutter vs native apps: which should you choose in 2026?</h1>
+    <p class="lede">You want your app on Android and iPhone, and every developer you ask recommends the tool they already use. This guide compares the three serious options for business apps, Kotlin Multiplatform, Flutter and two separate native apps, by what actually matters to the person paying: cost, how the app feels, who can maintain it, and risk.</p>
+    <span class="meta">By Ahmad El Lahib · senior Android developer since 2014, building Android and iPhone apps with Kotlin Multiplatform. I build with KMP, not Flutter, so I say where Flutter is the better choice too.</span>
+  </header>
+
+  <section class="article">
+<div class="answer">
+<p><b>Short answer:</b> pick <b>Kotlin Multiplatform (KMP)</b> if you already have an Android app in Kotlin, need deep access to phone hardware, or want native performance with one shared codebase. Pick <b>Flutter</b> for a brand-new app with a custom, identical design on both platforms and a team that already knows Dart. Pick <b>two native apps</b> (Kotlin and Swift) only when the app is your main product, you can fund two teams for years, and each platform must get new features the day they ship. For most business apps, KMP or Flutter costs about <b>30–50% more than one Android app</b>, where two native apps cost close to double.</p>
+</div>
+
+<h2>The three options in plain words</h2>
+<ul>
+<li><b>Kotlin Multiplatform (KMP):</b> the app's logic (data, networking, storage, rules) is written once in Kotlin and compiled into a real native Android app and a real native iOS app. With <b>Compose Multiplatform</b>, the screens can be shared too, or each platform can keep its own native screens. Google supports KMP for sharing code between Android and iOS, and JetBrains builds it.</li>
+<li><b>Flutter:</b> Google's toolkit where the whole app, including every screen, is written once in Dart. Flutter draws its own interface on both platforms, so the app looks the same everywhere. It is mature and has a large community and package library.</li>
+<li><b>Two native apps:</b> one Android app in Kotlin and one iOS app in Swift, usually by two developers or two teams. Nothing is shared except the backend.</li>
+</ul>
+<p>React Native (JavaScript) is a fourth option, popular with web teams. I left it out of the table because the choice for most business owners I talk to is between the three above, but the same questions apply to it.</p>
+
+<h2>Side by side</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th scope="col"></th><th scope="col">Kotlin Multiplatform</th><th scope="col">Flutter</th><th scope="col">Two native apps</th></tr></thead>
+<tbody>
+<tr><th scope="row">Cost for Android + iPhone<small>vs one Android app</small></th><td class="num">about +30–50%</td><td class="num">about +30–50%</td><td class="num">close to 2×</td></tr>
+<tr><th scope="row">What is shared</th><td>Logic always; screens optional</td><td>Everything</td><td>Nothing</td></tr>
+<tr><th scope="row">Look and feel</th><td>Native, or shared Compose screens</td><td>Same custom design on both</td><td>Fully native</td></tr>
+<tr><th scope="row">Existing Android app in Kotlin</th><td>Reuse most of it</td><td>Rewrite in Dart</td><td>Keep it, write iOS from zero</td></tr>
+<tr><th scope="row">Hardware: Bluetooth, NFC, camera, sensors</th><td>Direct, native APIs</td><td>Through plugins or own native code</td><td>Direct</td></tr>
+<tr><th scope="row">Language</th><td>Kotlin</td><td>Dart</td><td>Kotlin + Swift</td></tr>
+<tr><th scope="row">Easy to move away later</th><td>Yes: the code is native Kotlin</td><td>Hard: a full rewrite</td><td>Not needed</td></tr>
+</tbody>
+</table>
+</div>
+<p>Cost figures are typical 2026 freelance ranges for a business app, not offers. Real prices for Lebanon and the region are in <a href="/blog/app-development-cost-lebanon/">how much an app costs</a>.</p>
+
+<h2>When Kotlin Multiplatform is the better choice</h2>
+<ul>
+<li><b>You already have an Android app in Kotlin.</b> The networking, database and business rules can usually move into a shared module, so the iPhone app is built on code that already works instead of a rewrite.</li>
+<li><b>The app talks to hardware.</b> Bluetooth devices, NFC, printers, scanners, maps and background location are easier when you call the platform's own APIs directly.</li>
+<li><b>Offline work and sync matter.</b> A shared local database and one sync engine behave the same on both phones, which removes a whole class of "works on Android, broken on iPhone" bugs.</li>
+<li><b>You want an exit.</b> Every line is Kotlin or Swift. If you stop sharing later, you still have two native apps, not a codebase nobody else can use.</li>
+<li><b>You want native screens on one platform</b> and shared screens on the other, or shared logic with fully native iOS screens. KMP lets you decide screen by screen.</li>
+</ul>
+
+<h2>When Flutter is the better choice</h2>
+<ul>
+<li><b>A new app with a strongly branded design</b> that must look pixel-identical on Android and iPhone, such as a consumer app with custom animations.</li>
+<li><b>Your team already writes Dart</b> or you plan to hire from the large pool of Flutter developers.</li>
+<li><b>You need a quick prototype</b> with many ready-made packages and do not expect heavy hardware integration.</li>
+</ul>
+<p>Flutter is a good tool and I recommend it in these cases, even though I don't build with it. The trade-off is that everything lives in Dart and in Flutter's own rendering: switching away later means rewriting the app.</p>
+
+<h2>When two native apps are worth the cost</h2>
+<ul>
+<li>The app is the business itself, with millions of users, and each platform team ships weekly.</li>
+<li>You must adopt every new iOS and Android feature on the day it launches.</li>
+<li>You can fund and manage two teams for years, not only for the first release.</li>
+</ul>
+<p>For most companies, shops, clinics, delivery services and internal staff apps, this is more than they need.</p>
+
+<h2>Arabic and right-to-left apps</h2>
+<p>All three options can handle Arabic, but none of them does it for you. Mirrored layouts, numbers and phone numbers that stay left-to-right, mixed Arabic and English text, and Arabic fonts still need a developer who checks each screen in both directions. In KMP, Compose screens mirror automatically, and native iOS screens follow the system direction. More on this in <a href="/arabic-rtl-app-developer/">Arabic and RTL app development</a>.</p>
+
+<h2>Questions to ask before you choose</h2>
+<ol>
+<li>Do we already have an Android or iOS app, and in which language is it written?</li>
+<li>Which phone features does the app use: Bluetooth, NFC, camera, location in the background, printing?</li>
+<li>Must the app look identical on both platforms, or should it feel native on each?</li>
+<li>Who will maintain it in two years, and which developers are easy to hire where we are?</li>
+<li>Does it need to work offline?</li>
+<li>What happens if we want to move away from this technology later?</li>
+</ol>
+
+<h2>What I build, and an honest limit</h2>
+<p>I build Android apps in Kotlin and Android + iPhone apps with Kotlin Multiplatform, for example Fly Beirut Taxi, a ride and delivery app with three user roles, live tracking and Arabic and English, running on both platforms from one codebase. If you already have a Kotlin Android app, I can review it and tell you what can be shared with iOS. If your project is a better fit for Flutter, I will tell you so. I don't build payment, card, wallet or other financial apps.</p>
+<p>See <a href="/kotlin-multiplatform-developer/">Kotlin Multiplatform development</a>, <a href="/android-app-developer-lebanon/">freelance Android development</a>, or <a href="/hire-remote-android-developer/">hire a remote Android developer</a>.</p>
+
+    <h2>FAQ</h2>
+    <div class="faq"><details><summary>Is Kotlin Multiplatform better than Flutter?</summary><p>Neither is better for every app. Kotlin Multiplatform is the stronger choice when you already have a Kotlin Android app, need direct hardware access or want native screens. Flutter is the stronger choice for a new app with one custom design on both platforms and a team that knows Dart.</p></details><details><summary>Is Kotlin Multiplatform ready for production in 2026?</summary><p>Yes. Kotlin Multiplatform is stable, Google supports it for sharing code between Android and iOS, and Compose Multiplatform for iOS is stable. Companies use it in production apps, and I have shipped one myself.</p></details><details><summary>How much cheaper is one shared codebase than two native apps?</summary><p>For a typical business app, adding iPhone with Kotlin Multiplatform or Flutter adds roughly 30 to 50 percent to the cost of an Android-only app. Two separate native apps cost close to double, and you pay for both teams again with every update.</p></details><details><summary>Can my existing Android app become an iPhone app?</summary><p>If it is written in Kotlin with a reasonably clean structure, usually yes. The networking, data and business rules move into a shared Kotlin Multiplatform module, then the iPhone app is built on top. A short code review shows what can be shared as it is.</p></details><details><summary>Does a Kotlin Multiplatform app feel native on iPhone?</summary><p>It can. You can share screens with Compose Multiplatform, keep fully native SwiftUI screens on iOS, or mix both, so you decide how native each part of the app should feel.</p></details></div>
+  </section>
+
+  <section class="contact-sec" aria-labelledby="contact-h">
+    <div class="contact">
+      <h2 id="contact-h">Not sure which option fits your app?</h2>
+      <p>Tell me what the app does, whether you already have an Android version and which phone features it uses. I reply within one working day with the option I would choose and why, even if that is Flutter.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/96171312535">Message me on WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:ahmad@ahmadellahib.dev">Email me</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 <a href="/">Ahmad El Lahib</a> · Freelance developer in Baabda, Lebanon</span>
+    <span class="more"><a href="/blog/">Blog</a> · <span class="ltr">+961 71 312 535</span></span>
+  </footer>
+</div>
+<a class="wa" href="https://wa.me/96171312535" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-.8.8a4 4 0 0 1-1.9-1.9l.8-.8-1-2L9 9.5z" fill="currentColor" stroke="none"/></svg></a>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b0c5ae7c3c414172b4d238d3b7402cc6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

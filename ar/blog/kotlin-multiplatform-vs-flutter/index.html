@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kotlin Multiplatform أم Flutter أم تطبيقات أصلية في 2026؟</title>
+<meta name="description" content="Kotlin Multiplatform أم Flutter أم تطبيقان أصليان؟ التكلفة والشكل والفريق والمخاطر ومتى يناسب كلٌّ منها، من مطوّر أندرويد أول يطلق تطبيقات KMP.">
+<link rel="canonical" href="https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/">
+<link rel="alternate" hreflang="ar" href="https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/">
+<link rel="alternate" hreflang="en" href="https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/">
+<link rel="alternate" hreflang="x-default" href="https://ahmadellahib.dev/blog/kotlin-multiplatform-vs-flutter/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Ahmad El Lahib">
+<meta property="og:title" content="Kotlin Multiplatform أم Flutter أم تطبيقات أصلية في 2026؟ · أحمد اللهيب">
+<meta property="og:description" content="Kotlin Multiplatform أم Flutter أم تطبيقان أصليان؟ التكلفة والشكل والفريق والمخاطر ومتى يناسب كلٌّ منها، من مطوّر أندرويد أول يطلق تطبيقات KMP.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ahmad El Lahib">
+<meta property="og:locale" content="ar_LB">
+<meta property="og:image" content="https://ahmadellahib.dev/assets/og-banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/">
+<meta property="article:published_time" content="2026-12-08">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F5F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1513" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/pages.css?v=work1">
+<style>
+.article { max-width: 70ch; }
+.article h2 { font-size: clamp(24px, 3vw, 30px); margin: 36px 0 12px; }
+.article p, .article li { color: var(--ink); }
+.article p + p { margin-top: 12px; }
+.article ul, .article ol { padding-inline-start: 22px; display: grid; gap: 8px; margin: 12px 0; }
+.meta { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+html[lang="ar"] .meta { font-family: var(--body); }
+.answer { background: var(--accent-soft); border-radius: 14px; padding: 18px 20px; }
+.answer p { color: var(--ink); }
+.table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--rule); border-radius: 14px; background: var(--sheet); }
+.article table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.article th, .article td { text-align: start; padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.article tr:last-child td, .article tr:last-child th { border-bottom: 0; }
+.article thead th { font-size: 13px; color: var(--muted); font-weight: 600; }
+.article tbody th { font-weight: 600; }
+.article td small, .article th small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; margin-top: 2px; }
+.article .num { white-space: nowrap; font-weight: 600; }
+@media (max-width: 420px) { .article th, .article td { padding: 9px 8px; font-size: 14px; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/#post",
+      "headline": "Kotlin Multiplatform أم Flutter أم تطبيقات أصلية: ماذا تختار لتطبيقك في 2026؟",
+      "description": "Kotlin Multiplatform أم Flutter أم تطبيقان أصليان؟ التكلفة والشكل والفريق والمخاطر ومتى يناسب كلٌّ منها، من مطوّر أندرويد أول يطلق تطبيقات KMP.",
+      "inLanguage": "ar",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "url": "https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/",
+      "mainEntityOfPage": "https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/",
+      "image": "https://ahmadellahib.dev/assets/ahmad-el-lahib-square.jpg",
+      "author": {
+        "@id": "https://ahmadellahib.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://ahmadellahib.dev/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://ahmadellahib.dev/ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المدونة",
+          "item": "https://ahmadellahib.dev/ar/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Kotlin Multiplatform أم Flutter أم تطبيقات أصلية في 2026؟",
+          "item": "https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل Kotlin Multiplatform أفضل من Flutter؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا أحد منهما أفضل لكل تطبيق. Kotlin Multiplatform أقوى عندما يكون لديك تطبيق أندرويد بـ Kotlin، أو تحتاج وصولًا مباشرًا إلى العتاد، أو تريد شاشات أصلية. وFlutter أقوى لتطبيق جديد بتصميم خاص واحد على المنصّتين وفريق يعرف Dart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل Kotlin Multiplatform جاهز للإنتاج في 2026؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. Kotlin Multiplatform مستقر، وتدعمه Google لمشاركة الكود بين أندرويد وiOS، وCompose Multiplatform لـ iOS مستقر. تستعمله شركات في تطبيقات منشورة، وقد أطلقت تطبيقًا به بنفسي."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كم يوفّر الكود المشترك مقارنةً بتطبيقين أصليين؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لتطبيق أعمال عادي، إضافة آيفون بـ Kotlin Multiplatform أو Flutter تزيد نحو 30 إلى 50 بالمئة على تكلفة تطبيق أندرويد فقط. أما تطبيقان أصليان منفصلان فيكلّفان قرابة الضعف، وتدفع للفريقين مجددًا مع كل تحديث."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن أن يصبح تطبيق الأندرويد الحالي تطبيق آيفون؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "إذا كان مكتوبًا بـ Kotlin ببنية مرتّبة نسبيًا فالجواب غالبًا نعم. ينتقل الاتصال بالخادم والبيانات وقواعد العمل إلى وحدة Kotlin Multiplatform مشتركة، ثم يُبنى تطبيق آيفون فوقها. مراجعة قصيرة للكود تبيّن ما يمكن مشاركته كما هو."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يبدو تطبيق Kotlin Multiplatform أصليًا على آيفون؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن ذلك. تستطيع مشاركة الشاشات بـ Compose Multiplatform، أو إبقاء شاشات SwiftUI أصلية بالكامل على iOS، أو المزج بينهما، فتقرّر أنت مدى أصالة كل جزء من التطبيق."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="mark" href="/ar/"><span class="logo-glow"><img class="mark-logo" src="/assets/logo-mark-glow.png" width="140" height="48" alt=""></span>أحمد اللهيب</a>
+    <div class="links"><a href="/ar/android-app-developer-lebanon/">تطبيقات أندرويد</a><a href="/ar/website-developer-lebanon/">مواقع إلكترونية</a><a href="/ar/windows-app-developer-lebanon/">تطبيقات ويندوز</a><a href="/ar/blog/" aria-current="page">المدونة</a><a href="/ar/#contact">تواصل</a><a class="lang-switch" href="/blog/kotlin-multiplatform-vs-flutter/" lang="en" hreflang="en">English</a></div>
+  </nav>
+  <div class="crumbs"><a href="/ar/">الرئيسية</a> / <a href="/ar/blog/">المدونة</a></div>
+
+  <header class="hero">
+    <span class="meta">نُشر في 8 كانون الأول 2026 · 7 دقائق قراءة</span>
+    <h1><bdi dir="ltr">Kotlin Multiplatform</bdi> أم <bdi dir="ltr">Flutter</bdi> أم تطبيقات أصلية: ماذا تختار لتطبيقك في 2026؟</h1>
+    <p class="lede">تريد تطبيقك على أندرويد وآيفون، وكل مطوّر تسأله ينصحك بالأداة التي يستعملها أصلًا. هذا الدليل يقارن الخيارات الثلاثة الجدية لتطبيقات الأعمال، <bdi dir="ltr">Kotlin Multiplatform</bdi> و<bdi dir="ltr">Flutter</bdi> وتطبيقين أصليين منفصلين، بحسب ما يهمّ من يدفع فعلًا: التكلفة، وإحساس التطبيق، ومن سيصونه، والمخاطر.</p>
+    <span class="meta">بقلم أحمد اللهيب · مطوّر أندرويد أول منذ 2014، يبني تطبيقات أندرويد وآيفون بـ <bdi dir="ltr">Kotlin Multiplatform</bdi>. أنا أعمل بـ <bdi dir="ltr">KMP</bdi> وليس <bdi dir="ltr">Flutter</bdi>، لذلك أذكر أيضًا متى يكون <bdi dir="ltr">Flutter</bdi> الخيار الأفضل.</span>
+  </header>
+
+  <section class="article">
+<div class="answer">
+<p><b>الجواب المختصر:</b> اختر <b><bdi dir="ltr">Kotlin Multiplatform</bdi></b> إذا كان لديك تطبيق أندرويد مكتوب بـ <bdi dir="ltr">Kotlin</bdi>، أو تحتاج وصولًا عميقًا إلى عتاد الهاتف، أو تريد أداءً أصليًا مع كود مشترك واحد. اختر <b><bdi dir="ltr">Flutter</bdi></b> لتطبيق جديد بتصميم خاص ومتطابق على المنصّتين وفريق يعرف <bdi dir="ltr">Dart</bdi>. واختر <b>تطبيقين أصليين</b> (<bdi dir="ltr">Kotlin</bdi> و<bdi dir="ltr">Swift</bdi>) فقط عندما يكون التطبيق هو منتجك الأساسي وتستطيع تمويل فريقين لسنوات. لمعظم تطبيقات الأعمال، يكلّف <bdi dir="ltr">Kotlin Multiplatform</bdi> أو <bdi dir="ltr">Flutter</bdi> نحو <b>30–50% أكثر من تطبيق أندرويد واحد</b>، بينما يكلّف تطبيقان أصليان ما يقارب الضعف.</p>
+</div>
+
+<h2>الخيارات الثلاثة بكلمات بسيطة</h2>
+<ul>
+<li><b><bdi dir="ltr">Kotlin Multiplatform</bdi> (<bdi dir="ltr">KMP</bdi>):</b> منطق التطبيق (البيانات والاتصال بالخادم والتخزين والقواعد) يُكتب مرة واحدة بـ <bdi dir="ltr">Kotlin</bdi> ويتحوّل إلى تطبيق أندرويد أصلي وتطبيق آيفون أصلي. ومع <bdi dir="ltr">Compose Multiplatform</bdi> يمكن مشاركة الشاشات أيضًا، أو إبقاء شاشات أصلية لكل منصّة. تدعم Google هذه التقنية لمشاركة الكود بين أندرويد وiOS، وتطوّرها JetBrains.</li>
+<li><b><bdi dir="ltr">Flutter</bdi>:</b> أداة من Google يُكتب فيها التطبيق كله، بما فيه كل الشاشات، مرة واحدة بلغة <bdi dir="ltr">Dart</bdi>. يرسم <bdi dir="ltr">Flutter</bdi> واجهته بنفسه على المنصّتين، فيبدو التطبيق متطابقًا في كل مكان. وهو ناضج وله مجتمع كبير ومكتبة حزم واسعة.</li>
+<li><b>تطبيقان أصليان:</b> تطبيق أندرويد بـ <bdi dir="ltr">Kotlin</bdi> وتطبيق iOS بـ <bdi dir="ltr">Swift</bdi>، عادةً من مطوّرَين أو فريقين. لا يُشترك شيء سوى الخادم.</li>
+</ul>
+<p><bdi dir="ltr">React Native</bdi> (جافاسكريبت) خيار رابع شائع لدى فرق الويب. لم أضعه في الجدول لأن اختيار معظم أصحاب الأعمال الذين أتحدث معهم يكون بين الثلاثة أعلاه، لكن الأسئلة نفسها تنطبق عليه.</p>
+
+<h2>مقارنة جنبًا إلى جنب</h2>
+<div class="table-wrap">
+<table>
+<thead><tr><th scope="col"></th><th scope="col"><bdi dir="ltr">Kotlin Multiplatform</bdi></th><th scope="col"><bdi dir="ltr">Flutter</bdi></th><th scope="col">تطبيقان أصليان</th></tr></thead>
+<tbody>
+<tr><th scope="row">تكلفة أندرويد + آيفون<small>مقارنةً بتطبيق أندرويد واحد</small></th><td class="num">نحو +30–50%</td><td class="num">نحو +30–50%</td><td class="num">قرابة الضعف</td></tr>
+<tr><th scope="row">ما الذي يُشترك</th><td>المنطق دائمًا، والشاشات اختياريًا</td><td>كل شيء</td><td>لا شيء</td></tr>
+<tr><th scope="row">الشكل والإحساس</th><td>أصلي، أو شاشات <bdi dir="ltr">Compose</bdi> مشتركة</td><td>التصميم الخاص نفسه على المنصّتين</td><td>أصلي بالكامل</td></tr>
+<tr><th scope="row">تطبيق أندرويد موجود بـ <bdi dir="ltr">Kotlin</bdi></th><td>إعادة استعمال معظمه</td><td>إعادة كتابته بـ <bdi dir="ltr">Dart</bdi></td><td>يبقى، ويُكتب iOS من الصفر</td></tr>
+<tr><th scope="row">العتاد: بلوتوث، <bdi dir="ltr">NFC</bdi>، الكاميرا، الحسّاسات</th><td>مباشرة عبر واجهات النظام</td><td>عبر إضافات أو كود أصلي إضافي</td><td>مباشرة</td></tr>
+<tr><th scope="row">اللغة</th><td><bdi dir="ltr">Kotlin</bdi></td><td><bdi dir="ltr">Dart</bdi></td><td><bdi dir="ltr">Kotlin + Swift</bdi></td></tr>
+<tr><th scope="row">سهولة الانتقال لاحقًا</th><td>نعم: الكود <bdi dir="ltr">Kotlin</bdi> أصلي</td><td>صعب: إعادة كتابة كاملة</td><td>غير ضروري</td></tr>
+</tbody>
+</table>
+</div>
+<p>أرقام التكلفة نطاقات شائعة لعام 2026 لدى المطوّرين المستقلين لتطبيق أعمال، وليست عروض أسعار. الأسعار الفعلية في لبنان والمنطقة في <a href="/ar/blog/app-development-cost-lebanon/">كم تكلفة تطبيق موبايل</a>.</p>
+
+<h2>متى يكون <bdi dir="ltr">Kotlin Multiplatform</bdi> الخيار الأفضل</h2>
+<ul>
+<li><b>لديك تطبيق أندرويد مكتوب بـ <bdi dir="ltr">Kotlin</bdi>.</b> الاتصال بالخادم وقاعدة البيانات وقواعد العمل تنتقل عادةً إلى وحدة مشتركة، فيُبنى تطبيق آيفون على كود يعمل أصلًا بدل إعادة الكتابة.</li>
+<li><b>التطبيق يتعامل مع العتاد.</b> أجهزة البلوتوث و<bdi dir="ltr">NFC</bdi> والطابعات والماسحات والخرائط والموقع في الخلفية أسهل عندما تستدعي واجهات النظام مباشرة.</li>
+<li><b>العمل دون إنترنت والمزامنة مهمّان.</b> قاعدة بيانات محلية مشتركة ومحرّك مزامنة واحد يتصرّفان بالطريقة نفسها على الهاتفين.</li>
+<li><b>تريد طريق خروج.</b> كل سطر هو <bdi dir="ltr">Kotlin</bdi> أو <bdi dir="ltr">Swift</bdi>. إذا توقفت عن المشاركة لاحقًا يبقى لديك تطبيقان أصليان.</li>
+<li><b>تريد شاشات أصلية على منصّة وشاشات مشتركة على الأخرى</b>، أو منطقًا مشتركًا مع شاشات iOS أصلية بالكامل. تقرّر ذلك شاشةً شاشة.</li>
+</ul>
+
+<h2>متى يكون <bdi dir="ltr">Flutter</bdi> الخيار الأفضل</h2>
+<ul>
+<li><b>تطبيق جديد بتصميم مميّز</b> يجب أن يبدو متطابقًا تمامًا على أندرويد وآيفون، مثل تطبيق للمستهلكين بحركات خاصة.</li>
+<li><b>فريقك يكتب <bdi dir="ltr">Dart</bdi> أصلًا</b> أو تنوي التوظيف من العدد الكبير من مطوّري <bdi dir="ltr">Flutter</bdi>.</li>
+<li><b>تحتاج نموذجًا أوليًا سريعًا</b> بحزم جاهزة كثيرة ولا تتوقع تكاملًا ثقيلًا مع العتاد.</li>
+</ul>
+<p><bdi dir="ltr">Flutter</bdi> أداة جيدة وأنصح بها في هذه الحالات رغم أنني لا أعمل بها. المقابل أن كل شيء يعيش في <bdi dir="ltr">Dart</bdi> وفي طريقة الرسم الخاصة بـ <bdi dir="ltr">Flutter</bdi>: الانتقال عنه لاحقًا يعني إعادة كتابة التطبيق.</p>
+
+<h2>متى يستحق تطبيقان أصليان تكلفتهما</h2>
+<ul>
+<li>التطبيق هو العمل نفسه، بملايين المستخدمين، وكل فريق يطلق تحديثات أسبوعيًا.</li>
+<li>يجب أن تعتمد كل ميزة جديدة في iOS وأندرويد يوم إطلاقها.</li>
+<li>تستطيع تمويل فريقين وإدارتهما لسنوات، لا للإصدار الأول فقط.</li>
+</ul>
+<p>لمعظم الشركات والمتاجر والعيادات وخدمات التوصيل وتطبيقات الموظفين الداخلية، هذا أكثر من الحاجة.</p>
+
+<h2>التطبيقات العربية ومن اليمين إلى اليسار</h2>
+<p>الخيارات الثلاثة تدعم العربية، لكن لا أحد منها يقوم بالعمل عنك. الواجهات المعكوسة، والأرقام وأرقام الهواتف التي تبقى من اليسار إلى اليمين، والنص المختلط عربي وإنكليزي، والخطوط العربية، كلها تحتاج مطوّرًا يفحص كل شاشة بالاتجاهين. في <bdi dir="ltr">KMP</bdi> تنعكس شاشات <bdi dir="ltr">Compose</bdi> تلقائيًا، وتتبع شاشات iOS الأصلية اتجاه النظام.</p>
+
+<h2>أسئلة تطرحها قبل أن تختار</h2>
+<ol>
+<li>هل لدينا تطبيق أندرويد أو iOS، وبأي لغة كُتب؟</li>
+<li>ما ميزات الهاتف التي يستعملها التطبيق: بلوتوث، <bdi dir="ltr">NFC</bdi>، الكاميرا، الموقع في الخلفية، الطباعة؟</li>
+<li>هل يجب أن يبدو التطبيق متطابقًا على المنصّتين، أم أن يبدو أصليًا على كلٍّ منهما؟</li>
+<li>من سيصونه بعد سنتين، وأي مطوّرين يسهل توظيفهم حيث نحن؟</li>
+<li>هل يجب أن يعمل دون إنترنت؟</li>
+<li>ماذا يحدث إذا أردنا الانتقال عن هذه التقنية لاحقًا؟</li>
+</ol>
+
+<h2>ماذا أبني، وحدّ صريح</h2>
+<p>أبني تطبيقات أندرويد بـ <bdi dir="ltr">Kotlin</bdi> وتطبيقات أندرويد + آيفون بـ <bdi dir="ltr">Kotlin Multiplatform</bdi>، مثل Fly Beirut Taxi، تطبيق تنقّل وتوصيل بثلاثة أنواع مستخدمين وتتبّع مباشر بالعربية والإنكليزية، يعمل على المنصّتين من كود واحد. إذا كان لديك تطبيق أندرويد بـ <bdi dir="ltr">Kotlin</bdi>، أراجعه وأقول لك ما يمكن مشاركته مع iOS. وإذا كان مشروعك أنسب لـ <bdi dir="ltr">Flutter</bdi> فسأقول لك ذلك. لا أبني تطبيقات الدفع أو البطاقات أو المحافظ أو غيرها من التطبيقات المالية.</p>
+<p>اطّلع على <a href="/ar/android-app-developer-lebanon/">تطوير تطبيقات أندرويد</a> أو <a href="/ar/hire-remote-android-developer/">توظيف مطوّر أندرويد عن بُعد</a>، أو صفحة <a href="/kotlin-multiplatform-developer/" hreflang="en"><bdi dir="ltr">Kotlin Multiplatform</bdi> (بالإنكليزية)</a>.</p>
+
+    <h2>أسئلة شائعة</h2>
+    <div class="faq"><details><summary>هل Kotlin Multiplatform أفضل من Flutter؟</summary><p>لا أحد منهما أفضل لكل تطبيق. Kotlin Multiplatform أقوى عندما يكون لديك تطبيق أندرويد بـ Kotlin، أو تحتاج وصولًا مباشرًا إلى العتاد، أو تريد شاشات أصلية. وFlutter أقوى لتطبيق جديد بتصميم خاص واحد على المنصّتين وفريق يعرف Dart.</p></details><details><summary>هل Kotlin Multiplatform جاهز للإنتاج في 2026؟</summary><p>نعم. Kotlin Multiplatform مستقر، وتدعمه Google لمشاركة الكود بين أندرويد وiOS، وCompose Multiplatform لـ iOS مستقر. تستعمله شركات في تطبيقات منشورة، وقد أطلقت تطبيقًا به بنفسي.</p></details><details><summary>كم يوفّر الكود المشترك مقارنةً بتطبيقين أصليين؟</summary><p>لتطبيق أعمال عادي، إضافة آيفون بـ Kotlin Multiplatform أو Flutter تزيد نحو 30 إلى 50 بالمئة على تكلفة تطبيق أندرويد فقط. أما تطبيقان أصليان منفصلان فيكلّفان قرابة الضعف، وتدفع للفريقين مجددًا مع كل تحديث.</p></details><details><summary>هل يمكن أن يصبح تطبيق الأندرويد الحالي تطبيق آيفون؟</summary><p>إذا كان مكتوبًا بـ Kotlin ببنية مرتّبة نسبيًا فالجواب غالبًا نعم. ينتقل الاتصال بالخادم والبيانات وقواعد العمل إلى وحدة Kotlin Multiplatform مشتركة، ثم يُبنى تطبيق آيفون فوقها. مراجعة قصيرة للكود تبيّن ما يمكن مشاركته كما هو.</p></details><details><summary>هل يبدو تطبيق Kotlin Multiplatform أصليًا على آيفون؟</summary><p>يمكن ذلك. تستطيع مشاركة الشاشات بـ Compose Multiplatform، أو إبقاء شاشات SwiftUI أصلية بالكامل على iOS، أو المزج بينهما، فتقرّر أنت مدى أصالة كل جزء من التطبيق.</p></details></div>
+  </section>
+
+  <section class="contact-sec" aria-labelledby="contact-h">
+    <div class="contact">
+      <h2 id="contact-h">لست متأكدًا أي خيار يناسب تطبيقك؟</h2>
+      <p>أخبرني ماذا يفعل التطبيق، وهل لديك نسخة أندرويد، وما ميزات الهاتف التي يستعملها. أردّ خلال يوم عمل واحد بالخيار الذي أختاره ولماذا، حتى لو كان Flutter.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/96171312535">راسلني على واتساب</a>
+        <a class="btn btn-ghost" href="mailto:ahmad@ahmadellahib.dev">أرسل بريدًا إلكترونيًا</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 <a href="/ar/">أحمد اللهيب</a> · مطوّر مستقل في بعبدا، لبنان</span>
+    <span class="more"><a href="/ar/blog/">المدونة</a> · <span class="ltr">+961 71 312 535</span></span>
+  </footer>
+</div>
+<a class="wa" href="https://wa.me/96171312535" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-.8.8a4 4 0 0 1-1.9-1.9l.8-.8-1-2L9 9.5z" fill="currentColor" stroke="none"/></svg></a>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b0c5ae7c3c414172b4d238d3b7402cc6"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
