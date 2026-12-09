@@ -44,7 +44,7 @@ Start a project: [Project request form](https://ahmadellahib.dev/project-request
 
 - [Home](https://ahmadellahib.dev/) · [Arabic version](https://ahmadellahib.dev/ar/) · [Blog](https://ahmadellahib.dev/blog/)
 - Arabic pages (العربية): [Home](https://ahmadellahib.dev/ar/) · [Android apps](https://ahmadellahib.dev/ar/android-app-developer-lebanon/) · [Websites](https://ahmadellahib.dev/ar/website-developer-lebanon/) · [Windows apps](https://ahmadellahib.dev/ar/windows-app-developer-lebanon/) · [Blog](https://ahmadellahib.dev/ar/blog/)
-- Profiles: [LinkedIn](https://www.linkedin.com/in/ahmad-ellahib) · [GitHub](https://github.com/ahmadhlahib)
+- Profiles: [LinkedIn](https://www.linkedin.com/in/ahmad-ellahib) · [GitHub](https://github.com/ahmadhlahib) · [Clutch](https://clutch.co/profile/ahmad-el-lahib)
 - [CV](https://ahmadellahib.dev/cv.html)
 - [Beirut Strike](https://ahmadellahib.dev/BeirutStrike/): his own online 3D team shooter Android game set in real Beirut streets.
 - [Revier Autoankauf](https://revier-autoankauf.de/): a German website of close to 60 pages he built for a car-buying business in Bochum (local SEO, city pages).
