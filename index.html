@@ -31,6 +31,23 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://ahmadellahib.dev/#website",
+      "url": "https://ahmadellahib.dev/",
+      "name": "Ahmad El Lahib",
+      "alternateName": [
+        "ahmadellahib.dev",
+        "Ahmad El Lahib — Freelance App & Website Developer"
+      ],
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "publisher": {
+        "@id": "https://ahmadellahib.dev/#person"
+      }
+    },
+    {
       "@type": "Person",
       "@id": "https://ahmadellahib.dev/#person",
       "name": "Ahmad El Lahib",
@@ -70,6 +87,69 @@
       ] },
       "serviceType": ["Android app development", "Windows desktop app development", "Website development", "AI features in apps", "Web app development", "Device integration", "App maintenance and bug fixing", "KYC solutions and identity verification"],
       "sameAs": ["https://www.linkedin.com/in/ahmad-ellahib", "https://www.facebook.com/ahmadellahib.dev", "https://www.instagram.com/ahmed_el_lahib", "https://github.com/ahmadhlahib", "https://www.freelancer.com/u/alahib", "https://www.truelancer.com/freelancer/tluser4f02f148", "https://clutch.co/profile/ahmad-el-lahib"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ahmadellahib.dev/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are you available as a freelance developer in Lebanon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I'm based in Baabda, next to Beirut, and I take freelance projects from businesses in Beirut and across Lebanon. Most of the work happens remotely, with regular builds you can try on your own phone or computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kind of apps and websites can you build?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Native Android apps in Kotlin and Jetpack Compose, Windows desktop apps in C# and WPF, and websites and web apps. I also connect software to machines such as printers, barcode scanners, and serial or USB devices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you build POS or payment apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. I work full-time as a Senior Android Developer at areeba, a payments company, so I don't take freelance projects for POS, payment terminal, card payment or other payment apps that would compete with areeba. It's a matter of professionalism. I'm happy to help with any other kind of app or website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you use AI to build apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. I work with coding agents such as Claude Code every day, which makes delivery faster. I review, test and understand every change before it reaches you, and I can add AI features to your app too: on-device recognition, voice commands, and text-to-speech in Arabic and English."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you price a project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After a short call I send a written scope with screens and milestones, and a fixed price or a day rate — your choice. You know what you're getting and when before any work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you fix or update an app that already exists?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. If an app crashes, has drifted from its backend or needs a new SDK version, I find the cause, fix it, and add tests so it stays fixed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast do you reply?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Within one working day, with questions or a first estimate. The quickest way to reach me is WhatsApp or email."
+          }
+        }
+      ]
     }
   ]
 }
@@ -884,7 +964,7 @@ body { counter-reset: sec; }
 
   <section id="about" aria-labelledby="about-h">
     <div class="about">
-      <div class="portrait-wrap"><img class="portrait-img" src="assets/ahmad-el-lahib-portrait.jpg" alt="Ahmad El Lahib" width="640" height="800"></div>
+      <div class="portrait-wrap"><img class="portrait-img" src="assets/ahmad-el-lahib-portrait.jpg" alt="Ahmad El Lahib, freelance app and website developer in Lebanon" width="640" height="800" fetchpriority="high"></div>
       <div class="about-copy">
         <span class="eyebrow">About me</span>
         <h2 id="about-h" style="font-size:clamp(30px,4vw,46px);font-weight:700">Payments taught me to build things that <span class="scribble">can't fail quietly</span>.</h2>
@@ -950,6 +1030,7 @@ body { counter-reset: sec; }
         <h3>AI features in your app</h3>
         <p>Practical AI where it helps your users: face and text recognition on the phone, voice commands in Arabic and English, spoken audio from text, and smart checks on what users record.</p>
         <div class="tags"><span class="tag">ML Kit</span><span class="tag">Speech</span><span class="tag">Text-to-speech</span></div>
+        <a class="svc-more" href="/kyc-solution-developer/">KYC &amp; identity verification →</a>
       </article>
       <article class="svc">
         <div class="svc-top"><span class="ico" aria-hidden="true">⚡</span><span class="code">ai-dev/</span></div>
@@ -1143,7 +1224,7 @@ body { counter-reset: sec; }
   <section id="experience" aria-labelledby="exp-h">
     <div class="sec-head">
       <div><span class="eyebrow">Experience</span><h2 id="exp-h" style="margin-top:12px"><span class="scribble">12 years</span> of building software</h2></div>
-      <p>From backend systems in C# to the apps on payment terminals. <a href="cv.pdf">Download my full CV</a>.</p>
+      <p>From backend systems in C# to the apps on payment terminals. <a href="/cv.html">Read my full CV</a> or <a href="cv.pdf">download it as a PDF</a>.</p>
     </div>
     <div class="timeline">
       <div class="tl-item">
