@@ -238,6 +238,7 @@ nav {
 .hero-copy .eyebrow { line-height: 1.75; max-width: 60ch; }
 .hero h1 { font-size: clamp(40px, 6.2vw, 74px); font-weight: 800; letter-spacing: -0.02em; }
 .hero h1 em { font-style: normal; color: var(--accent); }
+.tagline { font-family: var(--display); font-weight: 700; font-size: clamp(20px, 2.1vw, 27px); line-height: 1.25; text-wrap: balance; max-width: 34ch; margin: 0; }
 .lede { font-size: clamp(18px, 1.6vw, 20px); color: var(--muted); max-width: 58ch; }
 .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
 .btn {
@@ -613,6 +614,7 @@ footer { align-items: center; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sun: #FFCC4D; --pink: #FF7AA2; } }
 :root[data-theme="dark"] { --sun: #FFCC4D; --pink: #FF7AA2; }
 .hero-copy > :nth-child(6) { animation-delay: .4s; }
+.hero-copy > :nth-child(7) { animation-delay: .48s; }
 
 /* hello chip with a waving hand */
 .hello {
@@ -899,7 +901,8 @@ body { counter-reset: sec; }
     <div class="hero-copy">
       <span class="hello"><span class="wave" aria-hidden="true">👋</span><span><span id="hello-text">Hi there</span>, I'm Ahmad</span></span>
       <span class="eyebrow">Senior Android Developer at areeba · Payment terminals, EMV &amp; POS apps · AI-assisted development · Freelance Android, Windows &amp; web apps</span>
-      <h1 aria-label="By day I build the software that takes the payment. For clients, I build the apps and websites around it.">By day I build the software that <em>takes the payment</em>. For clients, I build the <span class="rot" data-words="apps and websites|Android apps|Windows apps|websites|AI features|games">apps and websites</span> around it.</h1>
+      <h1 aria-label="Freelance app and website developer in Lebanon">Freelance <span class="rot" data-words="app &amp; website|Android app|Windows app|website|AI app|game">app &amp; website</span> developer <em>in Lebanon</em></h1>
+      <p class="tagline">By day I build the software that takes the payment. For clients, I build the apps and websites around it.</p>
       <p class="lede">I'm a freelance app and website developer in Lebanon, and a senior Android developer who works on payment terminals every day: card readers, cash-register links and vending machines. I bring the same care to the mobile apps, Windows apps and websites I build for clients — reliable, tested on real hardware, and pleasant to use. I build with AI every day, from coding agents to on-device machine learning and speech, so projects move faster without skipping the tests. Because I work at areeba, I don't take freelance POS or payment app projects.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#contact">Start a project</a>
