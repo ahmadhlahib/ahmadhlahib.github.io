@@ -63,7 +63,7 @@ html[lang="ar"] .meta { font-family: var(--body); }
       "description": "Kotlin Multiplatform أم Flutter أم تطبيقان أصليان؟ التكلفة والشكل والفريق والمخاطر ومتى يناسب كلٌّ منها، من مطوّر أندرويد أول يطلق تطبيقات KMP.",
       "inLanguage": "ar",
       "datePublished": "2026-12-08",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-14",
       "url": "https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/",
       "mainEntityOfPage": "https://ahmadellahib.dev/ar/blog/kotlin-multiplatform-vs-flutter/",
       "image": "https://ahmadellahib.dev/assets/ahmad-el-lahib-square.jpg",
@@ -139,6 +139,22 @@ html[lang="ar"] .meta { font-family: var(--body); }
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "يمكن ذلك. تستطيع مشاركة الشاشات بـ Compose Multiplatform، أو إبقاء شاشات SwiftUI أصلية بالكامل على iOS، أو المزج بينهما، فتقرّر أنت مدى أصالة كل جزء من التطبيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "من يطوّر Kotlin Multiplatform وFlutter؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kotlin Multiplatform تطوّره JetBrains، الشركة التي تقف خلف لغة Kotlin، وتدعمه Google لمشاركة الكود بين أندرويد وiOS. أمّا Flutter فتطوّره Google. كلاهما يُحدَّث باستمرار في 2026، فلن يتركك أي من الخيارين مع أداة مهجورة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "أيهما أسرع، Kotlin Multiplatform أم Flutter؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "في تطبيقات الأعمال العادية، كلاهما سريع إذا بُني التطبيق بعناية. Kotlin Multiplatform يعمل كتطبيق Kotlin عادي على أندرويد ويُحوَّل إلى كود أصلي على آيفون. وFlutter يحوّل كود Dart إلى كود أصلي ويرسم الشاشات بمحرّكه الخاص، وهذا يزيد قليلًا من حجم التطبيق."
           }
         }
       ]
@@ -217,6 +233,32 @@ html[lang="ar"] .meta { font-family: var(--body); }
 </ul>
 <p>لمعظم الشركات والمتاجر والعيادات وخدمات التوصيل وتطبيقات الموظفين الداخلية، هذا أكثر من الحاجة.</p>
 
+<h2>السرعة وحجم التطبيق وطريقة رسم الشاشات</h2>
+<p>كثيرون يسألون أي خيار أسرع. في تطبيق متجر أو حجز أو توصيل أو تطبيق للموظفين، الجواب الصريح أن المستخدم لن يشعر بفرق إذا بُني التطبيق بعناية. الفرق في طريقة عمل كل خيار من الداخل:</p>
+<ul>
+<li><strong><bdi dir="ltr">Kotlin Multiplatform</bdi>:</strong> على أندرويد هو تطبيق <bdi dir="ltr">Kotlin</bdi> عادي، فلا يضيف شيئًا يُذكر. وعلى آيفون يُحوَّل الكود المشترك إلى كود أصلي. الشاشات إمّا أصلية (<bdi dir="ltr">SwiftUI</bdi>) أو مشتركة عبر <bdi dir="ltr">Compose Multiplatform</bdi> الذي يرسمها بنفسه.</li>
+<li><strong><bdi dir="ltr">Flutter</bdi>:</strong> يُحوَّل كود <bdi dir="ltr">Dart</bdi> إلى كود أصلي، ويرسم <bdi dir="ltr">Flutter</bdi> كل شاشة بمحرّكه الخاص. لذلك يظهر التطبيق بالشكل نفسه على المنصّتين، ولذلك أيضًا يضيف المحرّك بضعة ميغابايت إلى حجم التنزيل.</li>
+<li><strong>تطبيقان أصليان:</strong> الخيار الأصغر حجمًا والأكثر مباشرة على كل منصّة، مقابل ضعف العمل تقريبًا.</li>
+</ul>
+<p>السرعة تهمّ فعلًا في الأجزاء التي ينتظرها المستخدم: فتح التطبيق، القوائم الطويلة، الخرائط، الكاميرا، والعمل حين تكون الشبكة ضعيفة. وهذه تعتمد على طريقة كتابة التطبيق أكثر من اعتمادها على الأداة.</p>
+
+<h2>لديك تطبيق أندرويد جاهز؟ ما الذي يتغيّر</h2>
+<p>هنا يظهر أكبر فرق بين الخيارين.</p>
+<ul>
+<li><strong>مع <bdi dir="ltr">Kotlin Multiplatform</bdi></strong> تحتفظ بتطبيق الأندرويد. الكود الذي يتصل بالخادم ويخزّن البيانات ويطبّق قواعد العمل ينتقل إلى وحدة مشتركة، ميزة بعد ميزة، ثم يُبنى تطبيق الآيفون فوقها. ويبقى تطبيق الأندرويد متاحًا في المتجر طوال الوقت.</li>
+<li><strong>مع <bdi dir="ltr">Flutter</bdi></strong> تبدأ من جديد. كود <bdi dir="ltr">Kotlin</bdi> الحالي لا يُعاد استعماله، فيُكتب تطبيقا الأندرويد والآيفون من جديد بلغة <bdi dir="ltr">Dart</bdi>، ويُستبدل تطبيق الأندرويد القديم عند جهوز الجديد.</li>
+</ul>
+<p>إذا كان تطبيق الأندرويد الحالي يعمل جيدًا ومكتوبًا بـ <bdi dir="ltr">Kotlin</bdi>، فتوسيعه هو غالبًا الطريق الأقل مخاطرة. وإذا كان قديمًا وصعب التعديل أو مكتوبًا بـ <bdi dir="ltr">Java</bdi> من دون اختبارات، فقد تكون البداية من جديد هي القرار الأفضل، وعندها يعود الخياران مطروحين.</p>
+
+<h2>من سيهتم بالتطبيق بعد ثلاث سنوات؟</h2>
+<p>الإصدار الأول هو الجزء الأصغر من التكلفة. قبل أن تختار، فكّر في من سيتابع التطبيق لاحقًا:</p>
+<ul>
+<li><strong>المطوّرون المتوفّرون:</strong> كل مطوّر أندرويد يكتب بـ <bdi dir="ltr">Kotlin</bdi> أصلًا، فكود <bdi dir="ltr">KMP</bdi> مألوف له. أمّا <bdi dir="ltr">Flutter</bdi> فيحتاج مطوّرين يعرفون <bdi dir="ltr">Dart</bdi> وطريقة <bdi dir="ltr">Flutter</bdi> في بناء الشاشات.</li>
+<li><strong>معرفة الآيفون:</strong> في الخيارين، يجب أن يفهم أحد في المشروع <bdi dir="ltr">Xcode</bdi> وتوقيع التطبيق ومراجعة <bdi dir="ltr">App Store</bdi> والأجزاء الخاصة بالآيفون. الكود المشترك لا يلغي هذا العمل.</li>
+<li><strong>من يقف خلف الأداة:</strong> <bdi dir="ltr">Kotlin Multiplatform</bdi> تطوّره <bdi dir="ltr">JetBrains</bdi> وتدعمه <bdi dir="ltr">Google</bdi> لمشاركة الكود بين أندرويد و<bdi dir="ltr">iOS</bdi>. و<bdi dir="ltr">Flutter</bdi> تطوّره <bdi dir="ltr">Google</bdi>. كلاهما يُحدَّث باستمرار في 2026.</li>
+<li><strong>التحديثات السنوية:</strong> كل سنة يصدر إصدار جديد من <bdi dir="ltr">iOS</bdi> وآخر من أندرويد. خصّص وقتًا للتحديث كل سنة أيًّا كان خيارك. كتبت عن ذلك في مقال <a href="/ar/blog/keep-your-app-up-to-date/">إبقاء تطبيقك محدّثًا</a>.</li>
+</ul>
+
 <h2>التطبيقات العربية ومن اليمين إلى اليسار</h2>
 <p>الخيارات الثلاثة تدعم العربية، لكن لا أحد منها يقوم بالعمل عنك. الواجهات المعكوسة، والأرقام وأرقام الهواتف التي تبقى من اليسار إلى اليمين، والنص المختلط عربي وإنكليزي، والخطوط العربية، كلها تحتاج مطوّرًا يفحص كل شاشة بالاتجاهين. في <bdi dir="ltr">KMP</bdi> تنعكس شاشات <bdi dir="ltr">Compose</bdi> تلقائيًا، وتتبع شاشات iOS الأصلية اتجاه النظام.</p>
 
@@ -235,7 +277,7 @@ html[lang="ar"] .meta { font-family: var(--body); }
 <p>اطّلع على <a href="/ar/android-app-developer-lebanon/">تطوير تطبيقات أندرويد</a> أو <a href="/ar/hire-remote-android-developer/">توظيف مطوّر أندرويد عن بُعد</a>، أو صفحة <a href="/kotlin-multiplatform-developer/" hreflang="en"><bdi dir="ltr">Kotlin Multiplatform</bdi> (بالإنكليزية)</a>.</p>
 
     <h2>أسئلة شائعة</h2>
-    <div class="faq"><details><summary>هل Kotlin Multiplatform أفضل من Flutter؟</summary><p>لا أحد منهما أفضل لكل تطبيق. Kotlin Multiplatform أقوى عندما يكون لديك تطبيق أندرويد بـ Kotlin، أو تحتاج وصولًا مباشرًا إلى العتاد، أو تريد شاشات أصلية. وFlutter أقوى لتطبيق جديد بتصميم خاص واحد على المنصّتين وفريق يعرف Dart.</p></details><details><summary>هل Kotlin Multiplatform جاهز للإنتاج في 2026؟</summary><p>نعم. Kotlin Multiplatform مستقر، وتدعمه Google لمشاركة الكود بين أندرويد وiOS، وCompose Multiplatform لـ iOS مستقر. تستعمله شركات في تطبيقات منشورة، وقد أطلقت تطبيقًا به بنفسي.</p></details><details><summary>كم يوفّر الكود المشترك مقارنةً بتطبيقين أصليين؟</summary><p>لتطبيق أعمال عادي، إضافة آيفون بـ Kotlin Multiplatform أو Flutter تزيد نحو 30 إلى 50 بالمئة على تكلفة تطبيق أندرويد فقط. أما تطبيقان أصليان منفصلان فيكلّفان قرابة الضعف، وتدفع للفريقين مجددًا مع كل تحديث.</p></details><details><summary>هل يمكن أن يصبح تطبيق الأندرويد الحالي تطبيق آيفون؟</summary><p>إذا كان مكتوبًا بـ Kotlin ببنية مرتّبة نسبيًا فالجواب غالبًا نعم. ينتقل الاتصال بالخادم والبيانات وقواعد العمل إلى وحدة Kotlin Multiplatform مشتركة، ثم يُبنى تطبيق آيفون فوقها. مراجعة قصيرة للكود تبيّن ما يمكن مشاركته كما هو.</p></details><details><summary>هل يبدو تطبيق Kotlin Multiplatform أصليًا على آيفون؟</summary><p>يمكن ذلك. تستطيع مشاركة الشاشات بـ Compose Multiplatform، أو إبقاء شاشات SwiftUI أصلية بالكامل على iOS، أو المزج بينهما، فتقرّر أنت مدى أصالة كل جزء من التطبيق.</p></details></div>
+    <div class="faq"><details><summary>هل Kotlin Multiplatform أفضل من Flutter؟</summary><p>لا أحد منهما أفضل لكل تطبيق. Kotlin Multiplatform أقوى عندما يكون لديك تطبيق أندرويد بـ Kotlin، أو تحتاج وصولًا مباشرًا إلى العتاد، أو تريد شاشات أصلية. وFlutter أقوى لتطبيق جديد بتصميم خاص واحد على المنصّتين وفريق يعرف Dart.</p></details><details><summary>هل Kotlin Multiplatform جاهز للإنتاج في 2026؟</summary><p>نعم. Kotlin Multiplatform مستقر، وتدعمه Google لمشاركة الكود بين أندرويد وiOS، وCompose Multiplatform لـ iOS مستقر. تستعمله شركات في تطبيقات منشورة، وقد أطلقت تطبيقًا به بنفسي.</p></details><details><summary>كم يوفّر الكود المشترك مقارنةً بتطبيقين أصليين؟</summary><p>لتطبيق أعمال عادي، إضافة آيفون بـ Kotlin Multiplatform أو Flutter تزيد نحو 30 إلى 50 بالمئة على تكلفة تطبيق أندرويد فقط. أما تطبيقان أصليان منفصلان فيكلّفان قرابة الضعف، وتدفع للفريقين مجددًا مع كل تحديث.</p></details><details><summary>هل يمكن أن يصبح تطبيق الأندرويد الحالي تطبيق آيفون؟</summary><p>إذا كان مكتوبًا بـ Kotlin ببنية مرتّبة نسبيًا فالجواب غالبًا نعم. ينتقل الاتصال بالخادم والبيانات وقواعد العمل إلى وحدة Kotlin Multiplatform مشتركة، ثم يُبنى تطبيق آيفون فوقها. مراجعة قصيرة للكود تبيّن ما يمكن مشاركته كما هو.</p></details><details><summary>هل يبدو تطبيق Kotlin Multiplatform أصليًا على آيفون؟</summary><p>يمكن ذلك. تستطيع مشاركة الشاشات بـ Compose Multiplatform، أو إبقاء شاشات SwiftUI أصلية بالكامل على iOS، أو المزج بينهما، فتقرّر أنت مدى أصالة كل جزء من التطبيق.</p></details><details><summary>من يطوّر Kotlin Multiplatform وFlutter؟</summary><p>Kotlin Multiplatform تطوّره JetBrains، الشركة التي تقف خلف لغة Kotlin، وتدعمه Google لمشاركة الكود بين أندرويد وiOS. أمّا Flutter فتطوّره Google. كلاهما يُحدَّث باستمرار في 2026، فلن يتركك أي من الخيارين مع أداة مهجورة.</p></details><details><summary>أيهما أسرع، Kotlin Multiplatform أم Flutter؟</summary><p>في تطبيقات الأعمال العادية، كلاهما سريع إذا بُني التطبيق بعناية. Kotlin Multiplatform يعمل كتطبيق Kotlin عادي على أندرويد ويُحوَّل إلى كود أصلي على آيفون. وFlutter يحوّل كود Dart إلى كود أصلي ويرسم الشاشات بمحرّكه الخاص، وهذا يزيد قليلًا من حجم التطبيق.</p></details></div>
   </section>
 
   <section class="contact-sec" aria-labelledby="contact-h">
