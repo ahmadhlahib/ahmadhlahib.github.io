@@ -162,7 +162,8 @@
 <title>Freelance App &amp; Website Developer in Lebanon · Ahmad El Lahib</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"></noscript>
 <style>
 /* Layout: asymmetric editorial — story on the left, a printed POS receipt on the right; sections run down a 12-col grid. */
 :root {
@@ -318,7 +319,7 @@ section { padding-block: clamp(56px, 8vw, 96px); border-top: 1px solid var(--rul
 .svc:nth-last-child(3) { border-bottom: 1px solid var(--rule); }
 .svc-off { background: color-mix(in srgb, var(--muted) 7%, transparent); }
 .svc-off .code, .svc-off h3 { color: var(--muted); }
-.svc-off .tag { color: var(--muted); background: color-mix(in srgb, var(--muted) 14%, transparent); }
+.svc-off .tag { color: color-mix(in srgb, var(--muted) 70%, var(--ink)); background: color-mix(in srgb, var(--muted) 14%, transparent); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .tag { font-family: var(--mono); font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 
@@ -695,7 +696,7 @@ footer { align-items: center; }
 .cup::before, .cup::after { content: ""; position: absolute; bottom: 85%; left: 38%; width: 3px; height: 9px; border-radius: 3px; background: var(--muted); opacity: 0; animation: steam 2.4s ease-out infinite; }
 .cup::after { left: 58%; animation-delay: 1.2s; }
 @keyframes steam { 20% { opacity: .55; } 100% { opacity: 0; transform: translateY(-12px) scaleX(.5); } }
-.psst { font-family: var(--mono); font-size: 12.5px; opacity: .75; }
+.psst { font-family: var(--mono); font-size: 12.5px; }
 .sr-coffee { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 @media (max-width: 520px) {
@@ -950,7 +951,7 @@ body { counter-reset: sec; }
       <video id="intro-video" controls preload="none" playsinline width="1280" height="720" poster="/assets/video/intro-poster.webp" aria-label="30-second intro film: Ahmad El Lahib, freelance app and website developer">
         <source src="/assets/video/ahmad-el-lahib-intro-720p.mp4" type="video/mp4">
       </video>
-      <button class="film-play" type="button" hidden aria-label="Play the 30-second intro film">
+      <button class="film-play" type="button" hidden>
         <span class="film-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5z"/></svg></span>
         <span class="film-meta">Watch the intro · 0:30 · sound on</span>
       </button>
